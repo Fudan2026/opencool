@@ -1,13 +1,43 @@
 {
-  "generatedAt": "2026-11-28T12:39:30.481Z",
+  "generatedAt": "2026-11-29T00:05:58.082Z",
   "source": {
     "path": "/themes.json",
     "note": "re-exported verbatim under the frozen path; the root /themes.json keeps evolving with the pipeline"
   },
   "status": "ok",
   "registry": "live",
-  "edition": "2026-11-28/19",
+  "edition": "2026-11-29/06",
   "themes": [
+    {
+      "key": "ai-compute",
+      "name": "算力",
+      "boardCode": "BK1134",
+      "boardName": "算力概念",
+      "boardChangePct": 10.58,
+      "boardUp": 252,
+      "boardDown": 3,
+      "articleHits": 3,
+      "matchedAliases": [
+        "英伟达"
+      ],
+      "constituents": [
+        {
+          "symbol": "000032",
+          "name": "深桑达Ａ",
+          "changePct": 10.03
+        },
+        {
+          "symbol": "001388",
+          "name": "信通电子",
+          "changePct": 10.02
+        },
+        {
+          "symbol": "000977",
+          "name": "浪潮信息",
+          "changePct": 10.01
+        }
+      ]
+    },
     {
       "key": "ai",
       "name": "人工智能",
@@ -16,11 +46,9 @@
       "boardChangePct": 9.2,
       "boardUp": 749,
       "boardDown": 11,
-      "articleHits": 7,
+      "articleHits": 3,
       "matchedAliases": [
-        "人工智能",
-        "AI",
-        "大模型"
+        "AI"
       ],
       "constituents": [
         {
@@ -41,6 +69,36 @@
       ]
     },
     {
+      "key": "gaming",
+      "name": "游戏",
+      "boardCode": "BK1046",
+      "boardName": "游戏Ⅱ",
+      "boardChangePct": 6.58,
+      "boardUp": 24,
+      "boardDown": 0,
+      "articleHits": 2,
+      "matchedAliases": [
+        "游戏"
+      ],
+      "constituents": [
+        {
+          "symbol": "300113",
+          "name": "顺网科技",
+          "changePct": 11.29
+        },
+        {
+          "symbol": "300031",
+          "name": "宝通科技",
+          "changePct": 9.6
+        },
+        {
+          "symbol": "002174",
+          "name": "游族网络",
+          "changePct": 8.95
+        }
+      ]
+    },
+    {
       "key": "comms",
       "name": "通信",
       "boardCode": "BK0448",
@@ -48,7 +106,7 @@
       "boardChangePct": 11.35,
       "boardUp": 94,
       "boardDown": 0,
-      "articleHits": 3,
+      "articleHits": 1,
       "matchedAliases": [
         "通信"
       ],
@@ -71,32 +129,32 @@
       ]
     },
     {
-      "key": "ai-compute",
-      "name": "算力",
-      "boardCode": "BK1134",
-      "boardName": "算力概念",
-      "boardChangePct": 10.58,
-      "boardUp": 252,
-      "boardDown": 3,
-      "articleHits": 3,
+      "key": "oil",
+      "name": "石油石化",
+      "boardCode": "BK1276",
+      "boardName": "油气开采Ⅱ",
+      "boardChangePct": 1.81,
+      "boardUp": 5,
+      "boardDown": 0,
+      "articleHits": 1,
       "matchedAliases": [
-        "算力"
+        "石油"
       ],
       "constituents": [
         {
-          "symbol": "000032",
-          "name": "深桑达Ａ",
-          "changePct": 10.03
+          "symbol": "601969",
+          "name": "海南矿业",
+          "changePct": 3.19
         },
         {
-          "symbol": "001388",
-          "name": "信通电子",
-          "changePct": 10.02
+          "symbol": "000968",
+          "name": "蓝焰控股",
+          "changePct": 2.24
         },
         {
-          "symbol": "000977",
-          "name": "浪潮信息",
-          "changePct": 10.01
+          "symbol": "600777",
+          "name": "新潮能源",
+          "changePct": 2.09
         }
       ]
     },
@@ -108,10 +166,8 @@
       "boardChangePct": 15,
       "boardUp": 188,
       "boardDown": 0,
-      "articleHits": 1,
-      "matchedAliases": [
-        "芯片"
-      ],
+      "articleHits": 0,
+      "matchedAliases": [],
       "constituents": [
         {
           "symbol": "300604",
@@ -127,36 +183,6 @@
           "symbol": "300456",
           "name": "赛微电子",
           "changePct": 14.8
-        }
-      ]
-    },
-    {
-      "key": "infra",
-      "name": "基建",
-      "boardCode": "BK1247",
-      "boardName": "基础建设",
-      "boardChangePct": 5.16,
-      "boardUp": 41,
-      "boardDown": 1,
-      "articleHits": 1,
-      "matchedAliases": [
-        "一带一路"
-      ],
-      "constituents": [
-        {
-          "symbol": "300948",
-          "name": "冠中生态",
-          "changePct": 11.96
-        },
-        {
-          "symbol": "300649",
-          "name": "杭州园林",
-          "changePct": 8.82
-        },
-        {
-          "symbol": "002200",
-          "name": "交投生态",
-          "changePct": 7.36
         }
       ]
     },
@@ -357,34 +383,6 @@
       ]
     },
     {
-      "key": "gaming",
-      "name": "游戏",
-      "boardCode": "BK1046",
-      "boardName": "游戏Ⅱ",
-      "boardChangePct": 6.58,
-      "boardUp": 24,
-      "boardDown": 0,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": [
-        {
-          "symbol": "300113",
-          "name": "顺网科技",
-          "changePct": 11.29
-        },
-        {
-          "symbol": "300031",
-          "name": "宝通科技",
-          "changePct": 9.6
-        },
-        {
-          "symbol": "002174",
-          "name": "游族网络",
-          "changePct": 8.95
-        }
-      ]
-    },
-    {
       "key": "pharma",
       "name": "创新药",
       "boardCode": "BK1106",
@@ -465,6 +463,34 @@
           "symbol": "000676",
           "name": "智度股份",
           "changePct": 7.61
+        }
+      ]
+    },
+    {
+      "key": "infra",
+      "name": "基建",
+      "boardCode": "BK1247",
+      "boardName": "基础建设",
+      "boardChangePct": 5.16,
+      "boardUp": 41,
+      "boardDown": 1,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "300948",
+          "name": "冠中生态",
+          "changePct": 11.96
+        },
+        {
+          "symbol": "300649",
+          "name": "杭州园林",
+          "changePct": 8.82
+        },
+        {
+          "symbol": "002200",
+          "name": "交投生态",
+          "changePct": 7.36
         }
       ]
     },
@@ -605,34 +631,6 @@
           "symbol": "300511",
           "name": "雪榕生物",
           "changePct": 4.7
-        }
-      ]
-    },
-    {
-      "key": "oil",
-      "name": "石油石化",
-      "boardCode": "BK1276",
-      "boardName": "油气开采Ⅱ",
-      "boardChangePct": 1.81,
-      "boardUp": 5,
-      "boardDown": 0,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": [
-        {
-          "symbol": "601969",
-          "name": "海南矿业",
-          "changePct": 3.19
-        },
-        {
-          "symbol": "000968",
-          "name": "蓝焰控股",
-          "changePct": 2.24
-        },
-        {
-          "symbol": "600777",
-          "name": "新潮能源",
-          "changePct": 2.09
         }
       ]
     },
