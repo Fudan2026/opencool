@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T07:34:58.510Z",
+  "generatedAt": "2026-11-29T16:30:22.314Z",
   "source": {
     "path": "/themes.json",
     "note": "re-exported verbatim under the frozen path; the root /themes.json keeps evolving with the pipeline"
   },
   "status": "ok",
   "registry": "live",
-  "edition": "2026-11-29/13",
+  "edition": "2026-11-29/19",
   "themes": [
     {
       "key": "ai-compute",
@@ -18,6 +18,7 @@
       "boardDown": 3,
       "articleHits": 3,
       "matchedAliases": [
+        "算力",
         "英伟达"
       ],
       "constituents": [
@@ -35,37 +36,6 @@
           "symbol": "000977",
           "name": "浪潮信息",
           "changePct": 10.01
-        }
-      ]
-    },
-    {
-      "key": "robotics",
-      "name": "机器人",
-      "boardCode": "BK1408",
-      "boardName": "机器人",
-      "boardChangePct": 10.55,
-      "boardUp": 22,
-      "boardDown": 0,
-      "articleHits": 3,
-      "matchedAliases": [
-        "机器人",
-        "人形机器人"
-      ],
-      "constituents": [
-        {
-          "symbol": "688836",
-          "name": "宇树科技-W",
-          "changePct": 19.92
-        },
-        {
-          "symbol": "688017",
-          "name": "绿的谐波",
-          "changePct": 15.14
-        },
-        {
-          "symbol": "688090",
-          "name": "瑞松科技",
-          "changePct": 14.68
         }
       ]
     },
@@ -96,6 +66,98 @@
           "symbol": "000555",
           "name": "神州信息",
           "changePct": 10
+        }
+      ]
+    },
+    {
+      "key": "brokerage",
+      "name": "券商",
+      "boardCode": "BK1366",
+      "boardName": "证券Ⅲ",
+      "boardChangePct": 6.15,
+      "boardUp": 48,
+      "boardDown": 0,
+      "articleHits": 3,
+      "matchedAliases": [
+        "证券",
+        "保险"
+      ],
+      "constituents": [
+        {
+          "symbol": "600095",
+          "name": "湘财股份",
+          "changePct": 10
+        },
+        {
+          "symbol": "002670",
+          "name": "国盛证券",
+          "changePct": 9.98
+        },
+        {
+          "symbol": "300059",
+          "name": "东方财富",
+          "changePct": 9.13
+        }
+      ]
+    },
+    {
+      "key": "robotics",
+      "name": "机器人",
+      "boardCode": "BK1408",
+      "boardName": "机器人",
+      "boardChangePct": 10.55,
+      "boardUp": 22,
+      "boardDown": 0,
+      "articleHits": 2,
+      "matchedAliases": [
+        "机器人",
+        "人形机器人"
+      ],
+      "constituents": [
+        {
+          "symbol": "688836",
+          "name": "宇树科技-W",
+          "changePct": 19.92
+        },
+        {
+          "symbol": "688017",
+          "name": "绿的谐波",
+          "changePct": 15.14
+        },
+        {
+          "symbol": "688090",
+          "name": "瑞松科技",
+          "changePct": 14.68
+        }
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "石油石化",
+      "boardCode": "BK1276",
+      "boardName": "油气开采Ⅱ",
+      "boardChangePct": 1.81,
+      "boardUp": 5,
+      "boardDown": 0,
+      "articleHits": 1,
+      "matchedAliases": [
+        "油价"
+      ],
+      "constituents": [
+        {
+          "symbol": "601969",
+          "name": "海南矿业",
+          "changePct": 3.19
+        },
+        {
+          "symbol": "000968",
+          "name": "蓝焰控股",
+          "changePct": 2.24
+        },
+        {
+          "symbol": "600777",
+          "name": "新潮能源",
+          "changePct": 2.09
         }
       ]
     },
@@ -380,34 +442,6 @@
       ]
     },
     {
-      "key": "brokerage",
-      "name": "券商",
-      "boardCode": "BK1366",
-      "boardName": "证券Ⅲ",
-      "boardChangePct": 6.15,
-      "boardUp": 48,
-      "boardDown": 0,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": [
-        {
-          "symbol": "600095",
-          "name": "湘财股份",
-          "changePct": 10
-        },
-        {
-          "symbol": "002670",
-          "name": "国盛证券",
-          "changePct": 9.98
-        },
-        {
-          "symbol": "300059",
-          "name": "东方财富",
-          "changePct": 9.13
-        }
-      ]
-    },
-    {
       "key": "media",
       "name": "传媒",
       "boardCode": "BK0486",
@@ -600,34 +634,6 @@
           "symbol": "300511",
           "name": "雪榕生物",
           "changePct": 4.7
-        }
-      ]
-    },
-    {
-      "key": "oil",
-      "name": "石油石化",
-      "boardCode": "BK1276",
-      "boardName": "油气开采Ⅱ",
-      "boardChangePct": 1.81,
-      "boardUp": 5,
-      "boardDown": 0,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": [
-        {
-          "symbol": "601969",
-          "name": "海南矿业",
-          "changePct": 3.19
-        },
-        {
-          "symbol": "000968",
-          "name": "蓝焰控股",
-          "changePct": 2.24
-        },
-        {
-          "symbol": "600777",
-          "name": "新潮能源",
-          "changePct": 2.09
         }
       ]
     },
