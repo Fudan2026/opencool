@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-11-30T23:18:18+08:00",
+  "generatedAt": "2026-12-01T05:22:57+08:00",
   "timezone": "Asia/Shanghai",
   "endpoints": [
     {
@@ -52,7 +52,7 @@
     "started": true,
     "expectedSlotsPerDay": 10,
     "firstDate": "2026-11-16",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-01",
     "totalSlots": 23,
     "totalRevisionFiles": 0,
     "days": [
@@ -145,12 +145,18 @@
         "slots": 0,
         "revisions": 0,
         "complete": false
+      },
+      {
+        "date": "2026-12-01",
+        "slots": 0,
+        "revisions": 0,
+        "complete": false
       }
     ]
   },
   "coverage": {
-    "days": 15,
-    "tradingDays": 11,
+    "days": 16,
+    "tradingDays": 12,
     "daysWithGaps": 10,
     "expectedSlots": 110,
     "capturedSlots": 23,
