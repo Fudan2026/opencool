@@ -95,8 +95,8 @@ included. No LLM behind any endpoint.
 - Point-in-time tape: /v1/manifest.json + /v1/asof/<YYYY-MM-DD>.json —
   23 immutable snapshot(s) across 15 day(s)
   (2026-11-16 → 2026-11-30),
-  23% of expected slots captured,
-  77 named gap(s). Every slot and every section carries
+  20.9% of expected slots captured,
+  87 named gap(s). Every slot and every section carries
   asOf (market clock) + observedAt (our fetch clock); a re-capture writes
   <HHMM>.rev-N.json and never rewrites the base bytes.
 - Integrity surface: /integrity.html + /v1/coverage.json — per-day expected vs
