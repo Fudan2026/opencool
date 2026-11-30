@@ -1,304 +1,696 @@
 {
-  "generatedAt": "2026-11-30T08:14:29.961Z",
+  "generatedAt": "2026-11-30T15:15:51.145Z",
   "source": {
     "path": "/themes.json",
     "note": "re-exported verbatim under the frozen path; the root /themes.json keeps evolving with the pipeline"
   },
   "status": "ok",
   "registry": "live",
-  "edition": "2026-11-30/13",
+  "edition": "2026-11-30/19",
   "themes": [
     {
       "key": "ai",
       "name": "人工智能",
       "boardCode": "BK0800",
       "boardName": "人工智能",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 3,
+      "boardChangePct": 4.57,
+      "boardUp": 720,
+      "boardDown": 35,
+      "articleHits": 4,
       "matchedAliases": [
+        "人工智能",
         "AI"
       ],
-      "constituents": []
-    },
-    {
-      "key": "bank",
-      "name": "银行",
-      "boardCode": "BK1283",
-      "boardName": "银行",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 1,
-      "matchedAliases": [
-        "银行"
-      ],
-      "constituents": []
+      "constituents": [
+        {
+          "symbol": "000676",
+          "name": "智度股份",
+          "changePct": 10.06
+        },
+        {
+          "symbol": "000034",
+          "name": "神州数码",
+          "changePct": 10.02
+        },
+        {
+          "symbol": "000158",
+          "name": "常山北明",
+          "changePct": 10.02
+        }
+      ]
     },
     {
       "key": "ai-compute",
       "name": "算力",
       "boardCode": "BK1134",
       "boardName": "算力概念",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "semiconductor",
-      "name": "半导体",
-      "boardCode": "BK1036",
-      "boardName": "半导体",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "ev",
-      "name": "新能源车",
-      "boardCode": "BK0900",
-      "boardName": "新能源车",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "solar",
-      "name": "光伏",
-      "boardCode": "BK1031",
-      "boardName": "光伏设备",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "pharma",
-      "name": "创新药",
-      "boardCode": "BK1106",
-      "boardName": "创新药",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "liquor",
-      "name": "白酒",
-      "boardCode": "BK0896",
-      "boardName": "白酒",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "defense",
-      "name": "军工",
-      "boardCode": "BK0490",
-      "boardName": "军工",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "brokerage",
-      "name": "券商",
-      "boardCode": "BK1366",
-      "boardName": "证券Ⅲ",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "realestate",
-      "name": "房地产",
-      "boardCode": "BK0451",
-      "boardName": "房地产开发",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "coal",
-      "name": "煤炭",
-      "boardCode": "BK0437",
-      "boardName": "煤炭",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "metals",
-      "name": "有色金属",
-      "boardCode": "BK0732",
-      "boardName": "贵金属",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "oil",
-      "name": "石油石化",
-      "boardCode": "BK1276",
-      "boardName": "油气开采Ⅱ",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
+      "boardChangePct": 5.19,
+      "boardUp": 245,
+      "boardDown": 7,
+      "articleHits": 2,
+      "matchedAliases": [
+        "算力",
+        "GPU"
+      ],
+      "constituents": [
+        {
+          "symbol": "001339",
+          "name": "智微智能",
+          "changePct": 10
+        },
+        {
+          "symbol": "000938",
+          "name": "紫光股份",
+          "changePct": 8.74
+        },
+        {
+          "symbol": "000887",
+          "name": "中鼎股份",
+          "changePct": 6.94
+        }
+      ]
     },
     {
       "key": "agriculture",
       "name": "农业",
       "boardCode": "BK1261",
       "boardName": "种植业",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "consumer-elec",
-      "name": "消费电子",
-      "boardCode": "BK1037",
-      "boardName": "消费电子",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
+      "boardChangePct": 3.51,
+      "boardUp": 21,
+      "boardDown": 0,
+      "articleHits": 2,
+      "matchedAliases": [
+        "粮食"
+      ],
+      "constituents": [
+        {
+          "symbol": "600371",
+          "name": "万向德农",
+          "changePct": 10.04
+        },
+        {
+          "symbol": "920087",
+          "name": "秋乐种业",
+          "changePct": 6.62
+        },
+        {
+          "symbol": "300189",
+          "name": "神农种业",
+          "changePct": 5.5
+        }
+      ]
     },
     {
       "key": "robotics",
       "name": "机器人",
       "boardCode": "BK1408",
       "boardName": "机器人",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "quantum",
-      "name": "量子科技",
-      "boardCode": "BK0710",
-      "boardName": "量子科技",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "comms",
-      "name": "通信",
-      "boardCode": "BK0448",
-      "boardName": "通信设备",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "gaming",
-      "name": "游戏",
-      "boardCode": "BK1046",
-      "boardName": "游戏Ⅱ",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "media",
-      "name": "传媒",
-      "boardCode": "BK0486",
-      "boardName": "传媒",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "steel",
-      "name": "钢铁",
-      "boardCode": "BK1227",
-      "boardName": "特钢Ⅱ",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "infra",
-      "name": "基建",
-      "boardCode": "BK1247",
-      "boardName": "基础建设",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
+      "boardChangePct": 9.89,
+      "boardUp": 21,
+      "boardDown": 1,
+      "articleHits": 1,
+      "matchedAliases": [
+        "机器人"
+      ],
+      "constituents": [
+        {
+          "symbol": "300607",
+          "name": "拓斯达",
+          "changePct": 20
+        },
+        {
+          "symbol": "688165",
+          "name": "埃夫特-U",
+          "changePct": 18.49
+        },
+        {
+          "symbol": "688017",
+          "name": "绿的谐波",
+          "changePct": 18.32
+        }
+      ]
     },
     {
       "key": "travel",
       "name": "旅游酒店",
       "boardCode": "BK0485",
       "boardName": "旅游酒店",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
+      "boardChangePct": 1.89,
+      "boardUp": 33,
+      "boardDown": 5,
+      "articleHits": 1,
+      "matchedAliases": [
+        "酒店"
+      ],
+      "constituents": [
+        {
+          "symbol": "300756",
+          "name": "金马游乐",
+          "changePct": 5.82
+        },
+        {
+          "symbol": "300859",
+          "name": "西域旅游",
+          "changePct": 4.06
+        },
+        {
+          "symbol": "000428",
+          "name": "华天酒店",
+          "changePct": 4.05
+        }
+      ]
+    },
+    {
+      "key": "semiconductor",
+      "name": "半导体",
+      "boardCode": "BK1036",
+      "boardName": "半导体",
+      "boardChangePct": 7.6,
+      "boardUp": 186,
+      "boardDown": 2,
       "articleHits": 0,
       "matchedAliases": [],
-      "constituents": []
+      "constituents": [
+        {
+          "symbol": "300604",
+          "name": "长川科技",
+          "changePct": 18.91
+        },
+        {
+          "symbol": "001309",
+          "name": "德明利",
+          "changePct": 10
+        },
+        {
+          "symbol": "002371",
+          "name": "北方华创",
+          "changePct": 10
+        }
+      ]
+    },
+    {
+      "key": "consumer-elec",
+      "name": "消费电子",
+      "boardCode": "BK1037",
+      "boardName": "消费电子",
+      "boardChangePct": 6.22,
+      "boardUp": 97,
+      "boardDown": 2,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "000021",
+          "name": "深科技",
+          "changePct": 9.28
+        },
+        {
+          "symbol": "002855",
+          "name": "捷荣技术",
+          "changePct": 7.92
+        },
+        {
+          "symbol": "002655",
+          "name": "共达电声",
+          "changePct": 7.48
+        }
+      ]
+    },
+    {
+      "key": "comms",
+      "name": "通信",
+      "boardCode": "BK0448",
+      "boardName": "通信设备",
+      "boardChangePct": 6.1,
+      "boardUp": 91,
+      "boardDown": 3,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002902",
+          "name": "铭普光磁",
+          "changePct": 10.03
+        },
+        {
+          "symbol": "002792",
+          "name": "通宇通讯",
+          "changePct": 10.02
+        },
+        {
+          "symbol": "002281",
+          "name": "光迅科技",
+          "changePct": 10.01
+        }
+      ]
+    },
+    {
+      "key": "quantum",
+      "name": "量子科技",
+      "boardCode": "BK0710",
+      "boardName": "量子科技",
+      "boardChangePct": 5.38,
+      "boardUp": 82,
+      "boardDown": 3,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002268",
+          "name": "电科网安",
+          "changePct": 10.02
+        },
+        {
+          "symbol": "002222",
+          "name": "福晶科技",
+          "changePct": 10.01
+        },
+        {
+          "symbol": "002281",
+          "name": "光迅科技",
+          "changePct": 10.01
+        }
+      ]
+    },
+    {
+      "key": "ev",
+      "name": "新能源车",
+      "boardCode": "BK0900",
+      "boardName": "新能源车",
+      "boardChangePct": 4.9,
+      "boardUp": 688,
+      "boardDown": 30,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "000062",
+          "name": "深圳华强",
+          "changePct": 10
+        },
+        {
+          "symbol": "000559",
+          "name": "万向钱潮",
+          "changePct": 9.99
+        },
+        {
+          "symbol": "000021",
+          "name": "深科技",
+          "changePct": 9.28
+        }
+      ]
+    },
+    {
+      "key": "defense",
+      "name": "军工",
+      "boardCode": "BK0490",
+      "boardName": "军工",
+      "boardChangePct": 4.73,
+      "boardUp": 438,
+      "boardDown": 8,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "000697",
+          "name": "炼石航空",
+          "changePct": 8.44
+        },
+        {
+          "symbol": "000534",
+          "name": "万泽股份",
+          "changePct": 6.45
+        },
+        {
+          "symbol": "000066",
+          "name": "中国长城",
+          "changePct": 6.26
+        }
+      ]
+    },
+    {
+      "key": "media",
+      "name": "传媒",
+      "boardCode": "BK0486",
+      "boardName": "传媒",
+      "boardChangePct": 4.12,
+      "boardUp": 121,
+      "boardDown": 7,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "000676",
+          "name": "智度股份",
+          "changePct": 10.06
+        },
+        {
+          "symbol": "000892",
+          "name": "ST欢瑞",
+          "changePct": 10
+        },
+        {
+          "symbol": "001330",
+          "name": "博纳影业",
+          "changePct": 5.95
+        }
+      ]
+    },
+    {
+      "key": "solar",
+      "name": "光伏",
+      "boardCode": "BK1031",
+      "boardName": "光伏设备",
+      "boardChangePct": 4.06,
+      "boardUp": 65,
+      "boardDown": 3,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002150",
+          "name": "正泰电源",
+          "changePct": 10.01
+        },
+        {
+          "symbol": "002623",
+          "name": "亚玛顿",
+          "changePct": 7.59
+        },
+        {
+          "symbol": "300393",
+          "name": "中来股份",
+          "changePct": 6.27
+        }
+      ]
+    },
+    {
+      "key": "gaming",
+      "name": "游戏",
+      "boardCode": "BK1046",
+      "boardName": "游戏Ⅱ",
+      "boardChangePct": 3.77,
+      "boardUp": 24,
+      "boardDown": 0,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "300031",
+          "name": "宝通科技",
+          "changePct": 10.45
+        },
+        {
+          "symbol": "300494",
+          "name": "盛天网络",
+          "changePct": 7.88
+        },
+        {
+          "symbol": "300467",
+          "name": "迅游科技",
+          "changePct": 5.33
+        }
+      ]
+    },
+    {
+      "key": "pharma",
+      "name": "创新药",
+      "boardCode": "BK1106",
+      "boardName": "创新药",
+      "boardChangePct": 2.47,
+      "boardUp": 191,
+      "boardDown": 30,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "000766",
+          "name": "通化金马",
+          "changePct": 9.99
+        },
+        {
+          "symbol": "000908",
+          "name": "石药景峰",
+          "changePct": 3.96
+        },
+        {
+          "symbol": "000566",
+          "name": "海南海药",
+          "changePct": 3.84
+        }
+      ]
+    },
+    {
+      "key": "infra",
+      "name": "基建",
+      "boardCode": "BK1247",
+      "boardName": "基础建设",
+      "boardChangePct": 2.18,
+      "boardUp": 31,
+      "boardDown": 7,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002062",
+          "name": "宏润建设",
+          "changePct": 8.54
+        },
+        {
+          "symbol": "000010",
+          "name": "*ST美丽",
+          "changePct": 5.49
+        },
+        {
+          "symbol": "002307",
+          "name": "北新路桥",
+          "changePct": 4.53
+        }
+      ]
+    },
+    {
+      "key": "liquor",
+      "name": "白酒",
+      "boardCode": "BK0896",
+      "boardName": "白酒",
+      "boardChangePct": 1.82,
+      "boardUp": 33,
+      "boardDown": 8,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002183",
+          "name": "怡 亚 通",
+          "changePct": 7.92
+        },
+        {
+          "symbol": "002646",
+          "name": "天佑德酒",
+          "changePct": 5.27
+        },
+        {
+          "symbol": "002575",
+          "name": "群兴玩具",
+          "changePct": 4.93
+        }
+      ]
+    },
+    {
+      "key": "realestate",
+      "name": "房地产",
+      "boardCode": "BK0451",
+      "boardName": "房地产开发",
+      "boardChangePct": 1.52,
+      "boardUp": 62,
+      "boardDown": 23,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "000573",
+          "name": "粤宏远Ａ",
+          "changePct": 7.69
+        },
+        {
+          "symbol": "000620",
+          "name": "盈新发展",
+          "changePct": 5.17
+        },
+        {
+          "symbol": "000042",
+          "name": "中洲控股",
+          "changePct": 4.03
+        }
+      ]
+    },
+    {
+      "key": "metals",
+      "name": "有色金属",
+      "boardCode": "BK0732",
+      "boardName": "贵金属",
+      "boardChangePct": 1.36,
+      "boardUp": 11,
+      "boardDown": 2,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "000426",
+          "name": "兴业银锡",
+          "changePct": 5.62
+        },
+        {
+          "symbol": "601069",
+          "name": "西部黄金",
+          "changePct": 2.68
+        },
+        {
+          "symbol": "002716",
+          "name": "湖南白银",
+          "changePct": 1.54
+        }
+      ]
+    },
+    {
+      "key": "steel",
+      "name": "钢铁",
+      "boardCode": "BK1227",
+      "boardName": "特钢Ⅱ",
+      "boardChangePct": 1.33,
+      "boardUp": 9,
+      "boardDown": 3,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002443",
+          "name": "金洲管道",
+          "changePct": 8.22
+        },
+        {
+          "symbol": "688186",
+          "name": "广大特材",
+          "changePct": 3.88
+        },
+        {
+          "symbol": "002478",
+          "name": "常宝股份",
+          "changePct": 1.23
+        }
+      ]
+    },
+    {
+      "key": "bank",
+      "name": "银行",
+      "boardCode": "BK1283",
+      "boardName": "银行",
+      "boardChangePct": -0.65,
+      "boardUp": 12,
+      "boardDown": 28,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "600000",
+          "name": "浦发银行",
+          "changePct": -3.03
+        },
+        {
+          "symbol": "002936",
+          "name": "郑州银行",
+          "changePct": -1.67
+        },
+        {
+          "symbol": "001227",
+          "name": "兰州银行",
+          "changePct": -1.41
+        }
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "石油石化",
+      "boardCode": "BK1276",
+      "boardName": "油气开采Ⅱ",
+      "boardChangePct": 0.52,
+      "boardUp": 3,
+      "boardDown": 2,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "600777",
+          "name": "新潮能源",
+          "changePct": 2.56
+        },
+        {
+          "symbol": "600759",
+          "name": "ST洲际",
+          "changePct": -0.6
+        },
+        {
+          "symbol": "000968",
+          "name": "蓝焰控股",
+          "changePct": 0.51
+        }
+      ]
+    },
+    {
+      "key": "coal",
+      "name": "煤炭",
+      "boardCode": "BK0437",
+      "boardName": "煤炭",
+      "boardChangePct": -0.19,
+      "boardUp": 9,
+      "boardDown": 23,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "600408",
+          "name": "安泰集团",
+          "changePct": 5.42
+        },
+        {
+          "symbol": "002128",
+          "name": "电投能源",
+          "changePct": 4.15
+        },
+        {
+          "symbol": "600403",
+          "name": "大有能源",
+          "changePct": 2.26
+        }
+      ]
+    },
+    {
+      "key": "brokerage",
+      "name": "券商",
+      "boardCode": "BK1366",
+      "boardName": "证券Ⅲ",
+      "boardChangePct": 0.08,
+      "boardUp": 18,
+      "boardDown": 26,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002670",
+          "name": "国盛证券",
+          "changePct": 6.39
+        },
+        {
+          "symbol": "000776",
+          "name": "广发证券",
+          "changePct": 2.44
+        },
+        {
+          "symbol": "000728",
+          "name": "国元证券",
+          "changePct": -2.09
+        }
+      ]
     }
   ],
   "namespace": "v1"
