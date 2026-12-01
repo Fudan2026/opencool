@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-01T13:56:14+08:00",
+  "generatedAt": "2026-12-01T13:59:22+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -11,7 +11,7 @@
     "lastDate": "2026-12-01",
     "days": 16,
     "tradingDays": 12,
-    "snapshots": 23,
+    "snapshots": 24,
     "revisionFiles": 0
   },
   "days": [
@@ -802,15 +802,14 @@
       "tradingDay": true,
       "beforeLaunch": false,
       "expectedSlots": 7,
-      "capturedSlots": 0,
+      "capturedSlots": 1,
       "missingSlots": [
         "09:35",
         "10:05",
         "10:35",
         "11:05",
         "11:35",
-        "13:05",
-        "13:35"
+        "13:05"
       ],
       "pendingSlots": [
         "14:05",
@@ -818,7 +817,13 @@
         "15:05"
       ],
       "revisions": 0,
-      "sections": {},
+      "sections": {
+        "indices": 1,
+        "industries": 1,
+        "themes": 1,
+        "fundFlows": 1,
+        "limitPool": 1
+      },
       "gaps": [
         {
           "slot": "09:35",
@@ -849,11 +854,6 @@
           "slot": "13:05",
           "code": "missed",
           "reason": "no snapshot for 13:05 on 2026-12-01 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
-        },
-        {
-          "slot": "13:35",
-          "code": "missed",
-          "reason": "no snapshot for 13:35 on 2026-12-01 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
         }
       ]
     }
@@ -880,15 +880,15 @@
     {
       "key": "1d",
       "hours": 24,
-      "measured": 174,
-      "pending": 1826,
+      "measured": 613,
+      "pending": 1387,
       "available": true
     },
     {
       "key": "5d",
       "hours": 120,
-      "measured": 12,
-      "pending": 1988,
+      "measured": 181,
+      "pending": 1819,
       "available": true
     }
   ],
@@ -897,8 +897,8 @@
     "daysWithGaps": 11,
     "daysComplete": 1,
     "expectedSlots": 117,
-    "capturedSlots": 23,
-    "coveragePct": 19.7,
-    "gaps": 94
+    "capturedSlots": 24,
+    "coveragePct": 20.5,
+    "gaps": 93
   }
 }
