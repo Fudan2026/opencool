@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-02T09:55:47+08:00",
+  "generatedAt": "2026-12-02T09:58:01+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -11,7 +11,7 @@
     "lastDate": "2026-12-02",
     "days": 17,
     "tradingDays": 13,
-    "snapshots": 24,
+    "snapshots": 25,
     "revisionFiles": 0
   },
   "days": [
@@ -876,10 +876,8 @@
       "tradingDay": true,
       "beforeLaunch": false,
       "expectedSlots": 1,
-      "capturedSlots": 0,
-      "missingSlots": [
-        "09:35"
-      ],
+      "capturedSlots": 1,
+      "missingSlots": [],
       "pendingSlots": [
         "10:05",
         "10:35",
@@ -892,14 +890,14 @@
         "15:05"
       ],
       "revisions": 0,
-      "sections": {},
-      "gaps": [
-        {
-          "slot": "09:35",
-          "code": "missed",
-          "reason": "no snapshot for 09:35 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
-        }
-      ]
+      "sections": {
+        "indices": 1,
+        "industries": 1,
+        "themes": 1,
+        "fundFlows": 1,
+        "limitPool": 1
+      },
+      "gaps": []
     }
   ],
   "stories": {
@@ -917,32 +915,32 @@
     {
       "key": "1h",
       "hours": 1,
-      "measured": 196,
-      "pending": 1798,
+      "measured": 403,
+      "pending": 1591,
       "available": true
     },
     {
       "key": "1d",
       "hours": 24,
-      "measured": 314,
-      "pending": 1686,
+      "measured": 555,
+      "pending": 1445,
       "available": true
     },
     {
       "key": "5d",
       "hours": 120,
-      "measured": 69,
-      "pending": 1931,
+      "measured": 138,
+      "pending": 1862,
       "available": true
     }
   ],
   "gaps": [],
   "summary": {
-    "daysWithGaps": 12,
-    "daysComplete": 1,
+    "daysWithGaps": 11,
+    "daysComplete": 2,
     "expectedSlots": 121,
-    "capturedSlots": 24,
-    "coveragePct": 19.8,
-    "gaps": 97
+    "capturedSlots": 25,
+    "coveragePct": 20.7,
+    "gaps": 96
   }
 }
