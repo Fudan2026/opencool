@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-02T09:58:01+08:00",
+  "generatedAt": "2026-12-02T16:04:13+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -875,10 +875,9 @@
       "date": "2026-12-02",
       "tradingDay": true,
       "beforeLaunch": false,
-      "expectedSlots": 1,
+      "expectedSlots": 10,
       "capturedSlots": 1,
-      "missingSlots": [],
-      "pendingSlots": [
+      "missingSlots": [
         "10:05",
         "10:35",
         "11:05",
@@ -889,6 +888,7 @@
         "14:35",
         "15:05"
       ],
+      "pendingSlots": [],
       "revisions": 0,
       "sections": {
         "indices": 1,
@@ -897,7 +897,53 @@
         "fundFlows": 1,
         "limitPool": 1
       },
-      "gaps": []
+      "gaps": [
+        {
+          "slot": "10:05",
+          "code": "missed",
+          "reason": "no snapshot for 10:05 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:35",
+          "code": "missed",
+          "reason": "no snapshot for 10:35 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:05",
+          "code": "missed",
+          "reason": "no snapshot for 11:05 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:35",
+          "code": "missed",
+          "reason": "no snapshot for 11:35 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "13:05",
+          "code": "missed",
+          "reason": "no snapshot for 13:05 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "13:35",
+          "code": "missed",
+          "reason": "no snapshot for 13:35 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:05",
+          "code": "missed",
+          "reason": "no snapshot for 14:05 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:35",
+          "code": "missed",
+          "reason": "no snapshot for 14:35 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "15:05",
+          "code": "missed",
+          "reason": "no snapshot for 15:05 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        }
+      ]
     }
   ],
   "stories": {
@@ -906,41 +952,41 @@
     "withFirstSeenAt": 2000,
     "withoutFirstSeenAt": 0,
     "firstSeenCoveragePct": 100,
-    "editions": 87,
-    "sightings": 1756,
-    "storiesWithRevisions": 85,
-    "updatedAt": "2026-12-02T09:55:37+08:00"
+    "editions": 85,
+    "sightings": 1403,
+    "storiesWithRevisions": 81,
+    "updatedAt": "2026-12-02T16:03:58+08:00"
   },
   "horizons": [
     {
       "key": "1h",
       "hours": 1,
-      "measured": 403,
-      "pending": 1591,
+      "measured": 331,
+      "pending": 1668,
       "available": true
     },
     {
       "key": "1d",
       "hours": 24,
-      "measured": 555,
-      "pending": 1445,
+      "measured": 428,
+      "pending": 1572,
       "available": true
     },
     {
       "key": "5d",
       "hours": 120,
-      "measured": 138,
-      "pending": 1862,
+      "measured": 80,
+      "pending": 1920,
       "available": true
     }
   ],
   "gaps": [],
   "summary": {
-    "daysWithGaps": 11,
-    "daysComplete": 2,
-    "expectedSlots": 121,
+    "daysWithGaps": 12,
+    "daysComplete": 1,
+    "expectedSlots": 130,
     "capturedSlots": 25,
-    "coveragePct": 20.7,
-    "gaps": 96
+    "coveragePct": 19.2,
+    "gaps": 105
   }
 }
