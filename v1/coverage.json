@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-01T18:07:22+08:00",
+  "generatedAt": "2026-12-02T09:55:47+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
     "started": true,
     "expectedSlotsPerDay": 10,
     "firstDate": "2026-11-16",
-    "lastDate": "2026-12-01",
-    "days": 16,
-    "tradingDays": 12,
+    "lastDate": "2026-12-02",
+    "days": 17,
+    "tradingDays": 13,
     "snapshots": 24,
     "revisionFiles": 0
   },
@@ -870,6 +870,36 @@
           "reason": "no snapshot for 15:05 on 2026-12-01 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "tradingDay": true,
+      "beforeLaunch": false,
+      "expectedSlots": 1,
+      "capturedSlots": 0,
+      "missingSlots": [
+        "09:35"
+      ],
+      "pendingSlots": [
+        "10:05",
+        "10:35",
+        "11:05",
+        "11:35",
+        "13:05",
+        "13:35",
+        "14:05",
+        "14:35",
+        "15:05"
+      ],
+      "revisions": 0,
+      "sections": {},
+      "gaps": [
+        {
+          "slot": "09:35",
+          "code": "missed",
+          "reason": "no snapshot for 09:35 on 2026-12-02 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        }
+      ]
     }
   ],
   "stories": {
@@ -878,41 +908,41 @@
     "withFirstSeenAt": 2000,
     "withoutFirstSeenAt": 0,
     "firstSeenCoveragePct": 100,
-    "editions": 86,
-    "sightings": 1731,
-    "storiesWithRevisions": 87,
-    "updatedAt": "2026-12-01T18:06:27+08:00"
+    "editions": 87,
+    "sightings": 1756,
+    "storiesWithRevisions": 85,
+    "updatedAt": "2026-12-02T09:55:37+08:00"
   },
   "horizons": [
     {
       "key": "1h",
       "hours": 1,
-      "measured": 206,
-      "pending": 1788,
+      "measured": 196,
+      "pending": 1798,
       "available": true
     },
     {
       "key": "1d",
       "hours": 24,
-      "measured": 520,
-      "pending": 1480,
+      "measured": 314,
+      "pending": 1686,
       "available": true
     },
     {
       "key": "5d",
       "hours": 120,
-      "measured": 89,
-      "pending": 1911,
+      "measured": 69,
+      "pending": 1931,
       "available": true
     }
   ],
   "gaps": [],
   "summary": {
-    "daysWithGaps": 11,
+    "daysWithGaps": 12,
     "daysComplete": 1,
-    "expectedSlots": 120,
+    "expectedSlots": 121,
     "capturedSlots": 24,
-    "coveragePct": 20,
-    "gaps": 96
+    "coveragePct": 19.8,
+    "gaps": 97
   }
 }

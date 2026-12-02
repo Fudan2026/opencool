@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-01T18:07:22+08:00",
+  "generatedAt": "2026-12-02T09:55:47+08:00",
   "timezone": "Asia/Shanghai",
   "endpoints": [
     {
@@ -52,7 +52,7 @@
     "started": true,
     "expectedSlotsPerDay": 10,
     "firstDate": "2026-11-16",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "totalSlots": 24,
     "totalRevisionFiles": 0,
     "days": [
@@ -151,17 +151,23 @@
         "slots": 1,
         "revisions": 0,
         "complete": false
+      },
+      {
+        "date": "2026-12-02",
+        "slots": 0,
+        "revisions": 0,
+        "complete": false
       }
     ]
   },
   "coverage": {
-    "days": 16,
-    "tradingDays": 12,
-    "daysWithGaps": 11,
-    "expectedSlots": 120,
+    "days": 17,
+    "tradingDays": 13,
+    "daysWithGaps": 12,
+    "expectedSlots": 121,
     "capturedSlots": 24,
-    "coveragePct": 20,
-    "gaps": 96
+    "coveragePct": 19.8,
+    "gaps": 97
   },
   "license": {
     "code": "MIT",
