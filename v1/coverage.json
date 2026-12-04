@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-04T09:28:31+08:00",
+  "generatedAt": "2026-12-04T15:08:11+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -1023,10 +1023,9 @@
       "date": "2026-12-04",
       "tradingDay": true,
       "beforeLaunch": false,
-      "expectedSlots": 0,
+      "expectedSlots": 10,
       "capturedSlots": 0,
-      "missingSlots": [],
-      "pendingSlots": [
+      "missingSlots": [
         "09:35",
         "10:05",
         "10:35",
@@ -1038,9 +1037,61 @@
         "14:35",
         "15:05"
       ],
+      "pendingSlots": [],
       "revisions": 0,
       "sections": {},
-      "gaps": []
+      "gaps": [
+        {
+          "slot": "09:35",
+          "code": "missed",
+          "reason": "no snapshot for 09:35 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:05",
+          "code": "missed",
+          "reason": "no snapshot for 10:05 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:35",
+          "code": "missed",
+          "reason": "no snapshot for 10:35 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:05",
+          "code": "missed",
+          "reason": "no snapshot for 11:05 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:35",
+          "code": "missed",
+          "reason": "no snapshot for 11:35 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "13:05",
+          "code": "missed",
+          "reason": "no snapshot for 13:05 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "13:35",
+          "code": "missed",
+          "reason": "no snapshot for 13:35 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:05",
+          "code": "missed",
+          "reason": "no snapshot for 14:05 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:35",
+          "code": "missed",
+          "reason": "no snapshot for 14:35 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "15:05",
+          "code": "missed",
+          "reason": "no snapshot for 15:05 on 2026-12-04 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        }
+      ]
     }
   ],
   "stories": {
@@ -1049,10 +1100,10 @@
     "withFirstSeenAt": 2000,
     "withoutFirstSeenAt": 0,
     "firstSeenCoveragePct": 100,
-    "editions": 85,
-    "sightings": 1622,
-    "storiesWithRevisions": 75,
-    "updatedAt": "2026-12-04T09:17:40+08:00"
+    "editions": 84,
+    "sightings": 1987,
+    "storiesWithRevisions": 73,
+    "updatedAt": "2026-12-04T15:07:53+08:00"
   },
   "horizons": [
     {
@@ -1065,25 +1116,25 @@
     {
       "key": "1d",
       "hours": 24,
-      "measured": 292,
-      "pending": 1708,
+      "measured": 289,
+      "pending": 1711,
       "available": true
     },
     {
       "key": "5d",
       "hours": 120,
-      "measured": 27,
-      "pending": 1973,
+      "measured": 25,
+      "pending": 1975,
       "available": true
     }
   ],
   "gaps": [],
   "summary": {
-    "daysWithGaps": 13,
+    "daysWithGaps": 14,
     "daysComplete": 1,
-    "expectedSlots": 140,
+    "expectedSlots": 150,
     "capturedSlots": 25,
-    "coveragePct": 17.9,
-    "gaps": 115
+    "coveragePct": 16.7,
+    "gaps": 125
   }
 }

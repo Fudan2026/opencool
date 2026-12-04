@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T01:14:31.233Z",
+  "generatedAt": "2026-12-04T07:04:19.167Z",
   "source": "build-weekly",
   "windowDays": 7,
   "daysCovered": 7,
-  "editions": 19,
-  "avgSentiment": -1,
+  "editions": 20,
+  "avgSentiment": -1.7,
   "sentimentCurve": [
     {
       "date": "2026-11-27",
@@ -100,14 +100,19 @@
       "date": "2026-12-03",
       "hour": "06",
       "score": -3
+    },
+    {
+      "date": "2026-12-03",
+      "hour": "13",
+      "score": -16
     }
   ],
   "sectorAvg": [
     {
       "key": "crypto",
       "label": "加密",
-      "avg": -64.7,
-      "editions": 7
+      "avg": -68,
+      "editions": 8
     },
     {
       "key": "china-ashare",
@@ -124,32 +129,32 @@
     {
       "key": "us-equity",
       "label": "美股",
-      "avg": -17.2,
-      "editions": 19
+      "avg": -18.2,
+      "editions": 20
     },
     {
       "key": "commodity-fx",
       "label": "商品汇率",
-      "avg": -13,
-      "editions": 19
+      "avg": -14.2,
+      "editions": 20
     },
     {
       "key": "macro",
       "label": "宏观指数",
-      "avg": 12.2,
-      "editions": 13
+      "avg": 8.1,
+      "editions": 14
     },
     {
       "key": "china-etf",
       "label": "ETF",
-      "avg": -6.6,
-      "editions": 19
+      "avg": -7.7,
+      "editions": 20
     },
     {
       "key": "general",
       "label": "大盘综合",
-      "avg": -0.2,
-      "editions": 19
+      "avg": -0.6,
+      "editions": 20
     }
   ],
   "topEvents": [
@@ -158,49 +163,49 @@
       "displayName": "黄金期货",
       "title": "Comex Gold, Silver Settle Lower",
       "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
-      "count": 19
+      "count": 20
     },
     {
       "symbol": "GC=F",
       "displayName": "黄金期货",
       "title": "Russia's Crude Exports Fairly Stable Despite U.S. Sanctions, Goldman Says",
       "url": "https://www.wsj.com/articles/oil-futures-fall-after-trump-calls-for-tariffs-on-colombia-5b2a178c?mod=rss_markets_main",
-      "count": 19
+      "count": 20
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达董事会不考虑恢复黄仁勋的CEO职位",
       "url": "https://www.ftchinese.com/story/001111390",
-      "count": 19
+      "count": 20
     },
     {
       "symbol": "512480.SS",
       "displayName": "半导体ETF",
       "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
       "url": "https://www.ftchinese.com/story/001111367",
-      "count": 19
+      "count": 20
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
       "url": "https://www.ftchinese.com/story/001111367",
-      "count": 19
+      "count": 20
     },
     {
       "symbol": "512480.SS",
       "displayName": "半导体ETF",
       "title": "美议员就芯片出口管控问题向卢特尼克施压",
       "url": "https://www.ftchinese.com/story/001111365",
-      "count": 19
+      "count": 20
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达聘请前联邦检察官调查黄仁勋事件",
       "url": "https://www.ftchinese.com/story/001111342",
-      "count": 19
+      "count": 20
     },
     {
       "symbol": "NVDA",
@@ -350,32 +355,32 @@
     {
       "key": "ai-compute",
       "name": "算力",
-      "totalHits": 148
+      "totalHits": 154
     },
     {
       "key": "ai",
       "name": "人工智能",
-      "totalHits": 98
+      "totalHits": 102
     },
     {
       "key": "semiconductor",
       "name": "半导体",
-      "totalHits": 69
+      "totalHits": 74
     },
     {
       "key": "bank",
       "name": "银行",
-      "totalHits": 58
+      "totalHits": 61
     },
     {
       "key": "robotics",
       "name": "机器人",
-      "totalHits": 53
+      "totalHits": 57
     },
     {
       "key": "media",
       "name": "传媒",
-      "totalHits": 39
+      "totalHits": 41
     },
     {
       "key": "consumer-elec",
@@ -385,12 +390,17 @@
     {
       "key": "oil",
       "name": "石油石化",
-      "totalHits": 36
+      "totalHits": 37
     },
     {
       "key": "metals",
       "name": "有色金属",
-      "totalHits": 27
+      "totalHits": 30
+    },
+    {
+      "key": "gaming",
+      "name": "游戏",
+      "totalHits": 24
     },
     {
       "key": "brokerage",
@@ -398,31 +408,26 @@
       "totalHits": 24
     },
     {
-      "key": "gaming",
-      "name": "游戏",
-      "totalHits": 21
-    },
-    {
-      "key": "defense",
-      "name": "军工",
-      "totalHits": 12
+      "key": "comms",
+      "name": "通信",
+      "totalHits": 13
     }
   ],
   "indexRows": [
     {
       "name": "上证指数",
-      "avgChangePct": 2.2,
-      "editions": 17
+      "avgChangePct": 2.01,
+      "editions": 18
     },
     {
       "name": "深证成指",
-      "avgChangePct": 4.23,
-      "editions": 17
+      "avgChangePct": 3.83,
+      "editions": 18
     },
     {
       "name": "创业板指",
-      "avgChangePct": 6.57,
-      "editions": 17
+      "avgChangePct": 5.96,
+      "editions": 18
     }
   ],
   "note": "零 AI · 纯算术周报 · 不构成投资建议"
