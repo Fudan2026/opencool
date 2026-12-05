@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataThrough": "2026-12-05T06:46:02+08:00",
+  "dataThrough": "2026-12-05T11:09:43+08:00",
   "timezone": "Asia/Shanghai",
   "headlineMetric": "marketExcessPct",
   "headlineReason": "Cross-sectional excess is the standard market-factor abnormal return and is computable from exactly the two snapshots a horizon needs, so the headline is never absent for a window that is otherwise measurable. `rawReturnPct` and `sectorExcessPct` (vs the sector's own trailing drift over the same length) are published alongside for every sample, but the trailing baseline needs a full prior window of tape and is therefore null through the early history.",
@@ -66,29 +66,29 @@
     "withFirstSeen": 2000,
     "maxStories": 2000,
     "retentionDays": 30,
-    "updatedAt": "2026-12-05T06:49:25+08:00",
+    "updatedAt": "2026-12-05T11:12:16+08:00",
     "retainedFrom": "2026-11-02T07:02:11+08:00",
-    "retainedTo": "2026-12-05T06:46:02+08:00",
+    "retainedTo": "2026-12-05T11:09:43+08:00",
     "capBinding": true
   },
   "counts": {
     "stories": 2000,
     "attributed": {
-      "entity": 116,
+      "entity": 112,
       "topic": 0,
-      "market": 1884,
+      "market": 1888,
       "pending": 0,
       "unmapped": 0
     },
     "horizons": {
       "1h": {
-        "ok": 159,
-        "pending": 1841,
+        "ok": 95,
+        "pending": 1905,
         "gap": 0
       },
       "1d": {
-        "ok": 65,
-        "pending": 1935,
+        "ok": 62,
+        "pending": 1938,
         "gap": 0
       },
       "5d": {
@@ -99,7 +99,7 @@
     },
     "aggregates": {
       "byTopic": 6,
-      "byEntity": 45
+      "byEntity": 44
     },
     "observationsTotal": 2000,
     "observationsPublished": 400
@@ -143,7 +143,7 @@
         "expectedSign": "positive",
         "horizons": {
           "1h": {
-            "n": 4,
+            "n": 3,
             "status": "insufficient",
             "excluded": {
               "pending": 54,
@@ -154,7 +154,7 @@
             "n": 1,
             "status": "insufficient",
             "excluded": {
-              "pending": 57,
+              "pending": 56,
               "gap": 0
             }
           },
@@ -162,7 +162,7 @@
             "n": 1,
             "status": "insufficient",
             "excluded": {
-              "pending": 57,
+              "pending": 56,
               "gap": 0
             }
           }
@@ -174,7 +174,7 @@
         "expectedSign": null,
         "horizons": {
           "1h": {
-            "n": 1,
+            "n": 0,
             "status": "insufficient",
             "excluded": {
               "pending": 1,
@@ -185,7 +185,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 2,
+              "pending": 1,
               "gap": 0
             }
           },
@@ -193,7 +193,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 2,
+              "pending": 1,
               "gap": 0
             }
           }
@@ -236,7 +236,7 @@
         "expectedSign": "positive",
         "horizons": {
           "1h": {
-            "n": 3,
+            "n": 1,
             "status": "insufficient",
             "excluded": {
               "pending": 28,
@@ -247,7 +247,7 @@
             "n": 1,
             "status": "insufficient",
             "excluded": {
-              "pending": 30,
+              "pending": 28,
               "gap": 0
             }
           },
@@ -255,7 +255,7 @@
             "n": 1,
             "status": "insufficient",
             "excluded": {
-              "pending": 30,
+              "pending": 28,
               "gap": 0
             }
           }
@@ -331,7 +331,7 @@
         "expectedSign": null,
         "horizons": {
           "1h": {
-            "n": 1,
+            "n": 0,
             "status": "insufficient",
             "excluded": {
               "pending": 4,
@@ -342,7 +342,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 5,
+              "pending": 4,
               "gap": 0
             }
           },
@@ -350,7 +350,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 5,
+              "pending": 4,
               "gap": 0
             }
           }
@@ -579,7 +579,7 @@
         "expectedSign": null,
         "horizons": {
           "1h": {
-            "n": 1,
+            "n": 0,
             "status": "insufficient",
             "excluded": {
               "pending": 3,
@@ -590,7 +590,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 4,
+              "pending": 3,
               "gap": 0
             }
           },
@@ -598,7 +598,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 4,
+              "pending": 3,
               "gap": 0
             }
           }
@@ -641,7 +641,7 @@
         "expectedSign": null,
         "horizons": {
           "1h": {
-            "n": 1,
+            "n": 0,
             "status": "insufficient",
             "excluded": {
               "pending": 4,
@@ -652,7 +652,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 5,
+              "pending": 4,
               "gap": 0
             }
           },
@@ -660,7 +660,7 @@
             "n": 0,
             "status": "insufficient",
             "excluded": {
-              "pending": 5,
+              "pending": 4,
               "gap": 0
             }
           }
@@ -1566,37 +1566,6 @@
         }
       },
       {
-        "key": "贵州茅台",
-        "label": "贵州茅台 (白酒Ⅱ)",
-        "expectedSign": null,
-        "horizons": {
-          "1h": {
-            "n": 1,
-            "status": "insufficient",
-            "excluded": {
-              "pending": 0,
-              "gap": 0
-            }
-          },
-          "1d": {
-            "n": 0,
-            "status": "insufficient",
-            "excluded": {
-              "pending": 1,
-              "gap": 0
-            }
-          },
-          "5d": {
-            "n": 0,
-            "status": "insufficient",
-            "excluded": {
-              "pending": 1,
-              "gap": 0
-            }
-          }
-        }
-      },
-      {
         "key": "赛力斯",
         "label": "赛力斯 (电动乘用车)",
         "expectedSign": null,
@@ -1693,6 +1662,1356 @@
   },
   "observations": [
     {
+      "id": "st_02f9f45086",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_067ad30081",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_080d1bf8ce",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_0c29dd162e",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_0dc616652c",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_156dc4884b",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_176d477e04",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_17b99ca630",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_181bb246b7",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_18cfbfd7e8",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_19fae45a41",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_1dbb535fc7",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_1e06a78a95",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_20684ed532",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_231bd51171",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_23b31631bb",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_243cc5f9e4",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_49b0e09a46",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_4d39f7672b",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_55450691bb",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_58761a3426",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_5a2d138741",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_5c4321077f",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_6b0846c868",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_6e805a9265",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_71be2da28e",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_73770999d9",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_7a922f5d8e",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "policy",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_7da8bdf64d",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "policy",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_7fa0cc2969",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_7fdc1a239f",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_88e9721b64",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_8aada8152f",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_8ca85965ab",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_8da8d76652",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_8e82a0b140",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_97c403d975",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_a17136d3a7",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_a906454ad7",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_aa115a5cb5",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_ade5ab2001",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "policy",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_b043c2814d",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_b24c4004fe",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_b6f061d684",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_d462328dda",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_d6ac0a424f",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_e5b4ce3a88",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_e5fa1a11db",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_e94a163417",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_ecbc90a305",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_ef2675a6ba",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_f184669555",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_f5df625b70",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_f92162470e",
+      "firstSeenAt": "2026-12-05T11:09:43+08:00",
+      "firstEdition": "2026-12-05/06",
+      "topic": "filings",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T11:09:43+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
       "id": "st_116e173a1e",
       "firstSeenAt": "2026-12-05T06:46:02+08:00",
       "firstEdition": "2026-12-04/19",
@@ -1702,6 +3021,56 @@
       "attribution": "entity",
       "entity": "fed",
       "attributionReason": "fed → 有色金属 (metals): Fed policy reprices gold, the 贵金属 board's driver",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_265b8f200b",
+      "firstSeenAt": "2026-12-05T06:46:02+08:00",
+      "firstEdition": "2026-12-04/19",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_281c327f71",
+      "firstSeenAt": "2026-12-05T06:46:02+08:00",
+      "firstEdition": "2026-12-04/19",
+      "topic": "tech-ai",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
       "horizons": {
         "1h": {
           "status": "pending",
@@ -1797,6 +3166,31 @@
       "firstSeenAt": "2026-12-05T06:46:02+08:00",
       "firstEdition": "2026-12-04/19",
       "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_530a2ff4ac",
+      "firstSeenAt": "2026-12-05T06:46:02+08:00",
+      "firstEdition": "2026-12-04/19",
+      "topic": "world",
       "target": "index:000001",
       "targetLabel": "上证指数",
       "attribution": "market",
@@ -2268,6 +3662,31 @@
       }
     },
     {
+      "id": "st_f96398731e",
+      "firstSeenAt": "2026-12-05T06:46:02+08:00",
+      "firstEdition": "2026-12-04/19",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T06:46:02+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
       "id": "st_fbca6d8c5b",
       "firstSeenAt": "2026-12-05T06:46:02+08:00",
       "firstEdition": "2026-12-04/19",
@@ -2618,7 +4037,82 @@
       }
     },
     {
+      "id": "st_121f1c8d98",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_12afe325aa",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
       "id": "st_12d048c46b",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_17d74d5bf0",
       "firstSeenAt": "2026-12-05T05:38:03+08:00",
       "firstEdition": "2026-12-04/13",
       "topic": "global-markets",
@@ -3243,6 +4737,31 @@
       }
     },
     {
+      "id": "st_5c56baa632-2",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
       "id": "st_6129de4fe4",
       "firstSeenAt": "2026-12-05T05:38:03+08:00",
       "firstEdition": "2026-12-04/13",
@@ -3544,6 +5063,31 @@
     },
     {
       "id": "st_7a620f3e81",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_7c6fec7a86",
       "firstSeenAt": "2026-12-05T05:38:03+08:00",
       "firstEdition": "2026-12-04/13",
       "topic": "global-markets",
@@ -4018,6 +5562,31 @@
       }
     },
     {
+      "id": "st_a18ccb1b06-2",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
       "id": "st_a2dcc38995",
       "firstSeenAt": "2026-12-05T05:38:03+08:00",
       "firstEdition": "2026-12-04/13",
@@ -4093,6 +5662,31 @@
       }
     },
     {
+      "id": "st_a508a3e7a4",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "world",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
       "id": "st_a56bffac06",
       "firstSeenAt": "2026-12-05T05:38:03+08:00",
       "firstEdition": "2026-12-04/13",
@@ -4119,6 +5713,31 @@
     },
     {
       "id": "st_a61c6e42cc",
+      "firstSeenAt": "2026-12-05T05:38:03+08:00",
+      "firstEdition": "2026-12-04/13",
+      "topic": "global-markets",
+      "target": "index:000001",
+      "targetLabel": "上证指数",
+      "attribution": "market",
+      "entity": null,
+      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
+      "horizons": {
+        "1h": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "1d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        },
+        "5d": {
+          "status": "pending",
+          "reason": "no snapshot at or after firstSeenAt (2026-12-05T05:38:03+08:00); tape ends 2026-12-02T09:56:51+08:00"
+        }
+      }
+    },
+    {
+      "id": "st_a78f88c0dd",
       "firstSeenAt": "2026-12-05T05:38:03+08:00",
       "firstEdition": "2026-12-04/13",
       "topic": "global-markets",
@@ -10027,1656 +11646,6 @@
       "attribution": "entity",
       "entity": "pboc",
       "attributionReason": "pboc → 银行 (bank): PBOC policy is the direct driver of the bank board",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_92f362c230",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_940c3cfadb",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_94ba261a1b",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_958076c03e",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_959d53f093",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_99d5cfe7ee",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "opinion",
-      "target": "board:BK1276",
-      "targetLabel": "油气开采Ⅱ",
-      "attribution": "entity",
-      "entity": "opec",
-      "attributionReason": "opec → 石油石化 (oil): OPEC supply decisions are the oil board's own driver",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_9a601075f4",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_9c140ae171",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_9e0073ba09",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_9e5f9e6e8a",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a084502236",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a0e01c733b",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a0e2e82089",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "policy",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a12c1cac6c",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a216497efc",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a21f0f665e",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a289d1da1b",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "policy",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a617f5bc5b",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a79b8b73ef",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a81e8e8804",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a8d258d5cc",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a909a523dd",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_a9d972a53f",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "board:BK1587",
-      "targetLabel": "电信运营商",
-      "attribution": "entity",
-      "entity": "中国电信",
-      "attributionReason": "title names 中国电信 → 中国电信, a verified constituent of 电信运营商 (BK1587) in the committed board atlas",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_aa38b9303d",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_b073f0546b",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_b2588e0e21",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_b42d17a9cd",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_b8193abb84",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_b83ca18252",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_b9a5e2563a",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_b9ce18582c",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "board:BK1036",
-      "targetLabel": "半导体",
-      "attribution": "entity",
-      "entity": "tsmc",
-      "attributionReason": "tsmc → 半导体 (semiconductor): TSMC is the foundry read-through for the A-share chip board",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_ba4e288940",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_bab9ffe259",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_bc3e98e9c5",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_bda575f2ef",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c0674b9155",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c113e1be78",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c2c2e41459",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c4f7acf07f",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c684cab729",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c86145df44",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "board:BK1037",
-      "targetLabel": "消费电子",
-      "attribution": "entity",
-      "entity": "xiaomi",
-      "attributionReason": "xiaomi → 消费电子 (consumer-elec): Xiaomi is a listed consumer-electronics bellwether",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c8a097b77b",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_c98332637c",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_cd2c39e9e5",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_cd80521848",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_cda0a1aa28",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_cdbae39a3d",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_ce28c72c05",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_ceb9263230",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "board:BK1303",
-      "targetLabel": "锂电池",
-      "attribution": "entity",
-      "entity": "亿纬锂能",
-      "attributionReason": "title names 亿纬锂能 → 亿纬锂能, a verified constituent of 锂电池 (BK1303) in the committed board atlas",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_cfd00309f3",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d08a2c9379",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d16a7e68c3",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d2b820bf56",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d2fe28642b",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "filings",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d35c032bd0",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "tech-ai",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d3f1016ebf",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d4481d8ed6",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "filings",
-      "target": "board:BK1337",
-      "targetLabel": "品牌消费电子",
-      "attribution": "entity",
-      "entity": "安克创新",
-      "attributionReason": "title names 安克创新 → 安克创新, a verified constituent of 品牌消费电子 (BK1337) in the committed board atlas",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d95ab8f9ba",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_d972baaa59",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "board:BK1445",
-      "targetLabel": "安防设备",
-      "attribution": "entity",
-      "entity": "*ST英飞",
-      "attributionReason": "title names *ST英飞 → *ST英飞, a verified constituent of 安防设备 (BK1445) in the committed board atlas",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_dcab632c89",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_df5c5966b4",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_dff5fbf734",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_e14b437494",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_e36306c243",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_e59f95f8aa",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "world",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
-      "horizons": {
-        "1h": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "1d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        },
-        "5d": {
-          "status": "pending",
-          "reason": "no snapshot at or after firstSeenAt (2026-12-04T21:34:26+08:00); tape ends 2026-12-02T09:56:51+08:00"
-        }
-      }
-    },
-    {
-      "id": "st_e5fc0189ba",
-      "firstSeenAt": "2026-12-04T21:34:26+08:00",
-      "firstEdition": "2026-12-03/19",
-      "topic": "global-markets",
-      "target": "index:000001",
-      "targetLabel": "上证指数",
-      "attribution": "market",
-      "entity": null,
-      "attributionReason": "no entity or topic maps to a sector board — measured on 上证指数, which answers 'did the tape move', not 'did this sector move'",
       "horizons": {
         "1h": {
           "status": "pending",
