@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-07T17:19:12+08:00",
+  "generatedAt": "2026-12-08T06:46:58+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
     "started": true,
     "expectedSlotsPerDay": 10,
     "firstDate": "2026-11-16",
-    "lastDate": "2026-12-07",
-    "days": 22,
-    "tradingDays": 16,
+    "lastDate": "2026-12-08",
+    "days": 23,
+    "tradingDays": 17,
     "snapshots": 25,
     "revisionFiles": 0
   },
@@ -1190,6 +1190,29 @@
           "reason": "no snapshot for 15:05 on 2026-12-07 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "tradingDay": true,
+      "beforeLaunch": false,
+      "expectedSlots": 0,
+      "capturedSlots": 0,
+      "missingSlots": [],
+      "pendingSlots": [
+        "09:35",
+        "10:05",
+        "10:35",
+        "11:05",
+        "11:35",
+        "13:05",
+        "13:35",
+        "14:05",
+        "14:35",
+        "15:05"
+      ],
+      "revisions": 0,
+      "sections": {},
+      "gaps": []
     }
   ],
   "stories": {
@@ -1198,24 +1221,24 @@
     "withFirstSeenAt": 2000,
     "withoutFirstSeenAt": 0,
     "firstSeenCoveragePct": 100,
-    "editions": 87,
-    "sightings": 2418,
-    "storiesWithRevisions": 70,
-    "updatedAt": "2026-12-07T17:05:11+08:00"
+    "editions": 88,
+    "sightings": 2305,
+    "storiesWithRevisions": 64,
+    "updatedAt": "2026-12-08T06:46:45+08:00"
   },
   "horizons": [
     {
       "key": "1h",
       "hours": 1,
-      "measured": 36,
-      "pending": 1964,
+      "measured": 28,
+      "pending": 1972,
       "available": true
     },
     {
       "key": "1d",
       "hours": 24,
-      "measured": 44,
-      "pending": 1956,
+      "measured": 36,
+      "pending": 1964,
       "available": true
     },
     {
