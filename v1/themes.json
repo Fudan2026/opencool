@@ -1,44 +1,13 @@
 {
-  "generatedAt": "2026-12-07T22:45:02.239Z",
+  "generatedAt": "2026-12-07T23:09:16.216Z",
   "source": {
     "path": "/themes.json",
     "note": "re-exported verbatim under the frozen path; the root /themes.json keeps evolving with the pipeline"
   },
   "status": "ok",
   "registry": "live",
-  "edition": "2026-12-07/19",
+  "edition": "2026-12-08/06",
   "themes": [
-    {
-      "key": "ai-compute",
-      "name": "算力",
-      "boardCode": "BK1134",
-      "boardName": "算力概念",
-      "boardChangePct": -2.06,
-      "boardUp": 50,
-      "boardDown": 202,
-      "articleHits": 5,
-      "matchedAliases": [
-        "数据中心",
-        "英伟达"
-      ],
-      "constituents": [
-        {
-          "symbol": "001388",
-          "name": "信通电子",
-          "changePct": -4.07
-        },
-        {
-          "symbol": "002049",
-          "name": "紫光国微",
-          "changePct": -3.99
-        },
-        {
-          "symbol": "002042",
-          "name": "华孚时尚",
-          "changePct": -3.72
-        }
-      ]
-    },
     {
       "key": "ai",
       "name": "人工智能",
@@ -47,9 +16,8 @@
       "boardChangePct": -1.91,
       "boardUp": 167,
       "boardDown": 583,
-      "articleHits": 5,
+      "articleHits": 3,
       "matchedAliases": [
-        "人工智能",
         "AI"
       ],
       "constituents": [
@@ -71,32 +39,32 @@
       ]
     },
     {
-      "key": "brokerage",
-      "name": "券商",
-      "boardCode": "BK1366",
-      "boardName": "证券Ⅲ",
-      "boardChangePct": -0.66,
-      "boardUp": 10,
-      "boardDown": 33,
+      "key": "metals",
+      "name": "有色金属",
+      "boardCode": "BK0732",
+      "boardName": "贵金属",
+      "boardChangePct": 2.19,
+      "boardUp": 12,
+      "boardDown": 1,
       "articleHits": 2,
       "matchedAliases": [
-        "证券"
+        "黄金"
       ],
       "constituents": [
         {
-          "symbol": "002670",
-          "name": "国盛证券",
-          "changePct": -9.47
+          "symbol": "300139",
+          "name": "晓程科技",
+          "changePct": 3.9
         },
         {
-          "symbol": "002945",
-          "name": "华林证券",
-          "changePct": -2.91
+          "symbol": "000506",
+          "name": "招金黄金",
+          "changePct": 3.82
         },
         {
-          "symbol": "600095",
-          "name": "湘财股份",
-          "changePct": -2.73
+          "symbol": "000975",
+          "name": "山金国际",
+          "changePct": 3.82
         }
       ]
     },
@@ -325,34 +293,6 @@
       ]
     },
     {
-      "key": "metals",
-      "name": "有色金属",
-      "boardCode": "BK0732",
-      "boardName": "贵金属",
-      "boardChangePct": 2.19,
-      "boardUp": 12,
-      "boardDown": 1,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": [
-        {
-          "symbol": "300139",
-          "name": "晓程科技",
-          "changePct": 3.9
-        },
-        {
-          "symbol": "000506",
-          "name": "招金黄金",
-          "changePct": 3.82
-        },
-        {
-          "symbol": "000975",
-          "name": "山金国际",
-          "changePct": 3.82
-        }
-      ]
-    },
-    {
       "key": "solar",
       "name": "光伏",
       "boardCode": "BK1031",
@@ -377,6 +317,34 @@
           "symbol": "300051",
           "name": "琏升科技",
           "changePct": -3.69
+        }
+      ]
+    },
+    {
+      "key": "ai-compute",
+      "name": "算力",
+      "boardCode": "BK1134",
+      "boardName": "算力概念",
+      "boardChangePct": -2.06,
+      "boardUp": 50,
+      "boardDown": 202,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "001388",
+          "name": "信通电子",
+          "changePct": -4.07
+        },
+        {
+          "symbol": "002049",
+          "name": "紫光国微",
+          "changePct": -3.99
+        },
+        {
+          "symbol": "002042",
+          "name": "华孚时尚",
+          "changePct": -3.72
         }
       ]
     },
@@ -517,6 +485,34 @@
           "symbol": "300197",
           "name": "节能铁汉",
           "changePct": -4.21
+        }
+      ]
+    },
+    {
+      "key": "brokerage",
+      "name": "券商",
+      "boardCode": "BK1366",
+      "boardName": "证券Ⅲ",
+      "boardChangePct": -0.66,
+      "boardUp": 10,
+      "boardDown": 33,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": [
+        {
+          "symbol": "002670",
+          "name": "国盛证券",
+          "changePct": -9.47
+        },
+        {
+          "symbol": "002945",
+          "name": "华林证券",
+          "changePct": -2.91
+        },
+        {
+          "symbol": "600095",
+          "name": "湘财股份",
+          "changePct": -2.73
         }
       ]
     },
