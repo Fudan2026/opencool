@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-09T04:22:54+08:00",
+  "generatedAt": "2026-12-09T12:56:22+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -1269,15 +1269,16 @@
       "date": "2026-12-09",
       "tradingDay": true,
       "beforeLaunch": false,
-      "expectedSlots": 0,
+      "expectedSlots": 5,
       "capturedSlots": 0,
-      "missingSlots": [],
-      "pendingSlots": [
+      "missingSlots": [
         "09:35",
         "10:05",
         "10:35",
         "11:05",
-        "11:35",
+        "11:35"
+      ],
+      "pendingSlots": [
         "13:05",
         "13:35",
         "14:05",
@@ -1286,7 +1287,33 @@
       ],
       "revisions": 0,
       "sections": {},
-      "gaps": []
+      "gaps": [
+        {
+          "slot": "09:35",
+          "code": "missed",
+          "reason": "no snapshot for 09:35 on 2026-12-09 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:05",
+          "code": "missed",
+          "reason": "no snapshot for 10:05 on 2026-12-09 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:35",
+          "code": "missed",
+          "reason": "no snapshot for 10:35 on 2026-12-09 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:05",
+          "code": "missed",
+          "reason": "no snapshot for 11:05 on 2026-12-09 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:35",
+          "code": "missed",
+          "reason": "no snapshot for 11:35 on 2026-12-09 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        }
+      ]
     }
   ],
   "stories": {
@@ -1295,24 +1322,24 @@
     "withFirstSeenAt": 2000,
     "withoutFirstSeenAt": 0,
     "firstSeenCoveragePct": 100,
-    "editions": 88,
-    "sightings": 1805,
-    "storiesWithRevisions": 64,
-    "updatedAt": "2026-12-09T04:14:19+08:00"
+    "editions": 87,
+    "sightings": 1913,
+    "storiesWithRevisions": 67,
+    "updatedAt": "2026-12-09T12:56:12+08:00"
   },
   "horizons": [
     {
       "key": "1h",
       "hours": 1,
-      "measured": 17,
-      "pending": 1983,
+      "measured": 14,
+      "pending": 1986,
       "available": true
     },
     {
       "key": "1d",
       "hours": 24,
-      "measured": 19,
-      "pending": 1981,
+      "measured": 17,
+      "pending": 1983,
       "available": true
     },
     {
@@ -1325,11 +1352,11 @@
   ],
   "gaps": [],
   "summary": {
-    "daysWithGaps": 16,
+    "daysWithGaps": 17,
     "daysComplete": 1,
-    "expectedSlots": 170,
+    "expectedSlots": 175,
     "capturedSlots": 25,
-    "coveragePct": 14.7,
-    "gaps": 145
+    "coveragePct": 14.3,
+    "gaps": 150
   }
 }
