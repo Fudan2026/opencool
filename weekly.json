@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T16:04:11.965Z",
+  "generatedAt": "2026-12-11T17:02:22.583Z",
   "source": "build-weekly",
   "windowDays": 7,
-  "daysCovered": 7,
-  "editions": 21,
+  "daysCovered": 8,
+  "editions": 22,
   "avgSentiment": -12.1,
   "sentimentCurve": [
     {
@@ -110,6 +110,11 @@
       "date": "2026-12-10",
       "hour": "19",
       "score": -15
+    },
+    {
+      "date": "2026-12-11",
+      "hour": "06",
+      "score": -13
     }
   ],
   "sectorAvg": [
@@ -128,20 +133,20 @@
     {
       "key": "us-equity",
       "label": "美股",
-      "avg": -35.4,
-      "editions": 21
+      "avg": -35.7,
+      "editions": 22
     },
     {
       "key": "commodity-fx",
       "label": "商品汇率",
-      "avg": -29.7,
-      "editions": 21
+      "avg": -30.4,
+      "editions": 22
     },
     {
       "key": "china-etf",
       "label": "ETF",
-      "avg": -22.4,
-      "editions": 21
+      "avg": -19.8,
+      "editions": 22
     },
     {
       "key": "china-equity",
@@ -150,16 +155,16 @@
       "editions": 10
     },
     {
-      "key": "general",
-      "label": "大盘综合",
-      "avg": -7.3,
-      "editions": 21
-    },
-    {
       "key": "macro",
       "label": "宏观指数",
-      "avg": -6.4,
-      "editions": 14
+      "avg": -12.3,
+      "editions": 15
+    },
+    {
+      "key": "general",
+      "label": "大盘综合",
+      "avg": -7.5,
+      "editions": 22
     }
   ],
   "topEvents": [
@@ -168,49 +173,49 @@
       "displayName": "黄金期货",
       "title": "Comex Gold, Silver Settle Lower",
       "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
-      "count": 21
+      "count": 22
     },
     {
       "symbol": "GC=F",
       "displayName": "黄金期货",
       "title": "Russia's Crude Exports Fairly Stable Despite U.S. Sanctions, Goldman Says",
       "url": "https://www.wsj.com/articles/oil-futures-fall-after-trump-calls-for-tariffs-on-colombia-5b2a178c?mod=rss_markets_main",
-      "count": 21
+      "count": 22
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达董事会不考虑恢复黄仁勋的CEO职位",
       "url": "https://www.ftchinese.com/story/001111390",
-      "count": 21
+      "count": 22
     },
     {
       "symbol": "512480.SS",
       "displayName": "半导体ETF",
       "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
       "url": "https://www.ftchinese.com/story/001111367",
-      "count": 21
+      "count": 22
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
       "url": "https://www.ftchinese.com/story/001111367",
-      "count": 21
+      "count": 22
     },
     {
       "symbol": "512480.SS",
       "displayName": "半导体ETF",
       "title": "美议员就芯片出口管控问题向卢特尼克施压",
       "url": "https://www.ftchinese.com/story/001111365",
-      "count": 21
+      "count": 22
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达聘请前联邦检察官调查黄仁勋事件",
       "url": "https://www.ftchinese.com/story/001111342",
-      "count": 21
+      "count": 22
     },
     {
       "symbol": "BTC-USD",
@@ -344,53 +349,53 @@
       "lastSeen": "2026-12-05"
     },
     {
-      "term": "checks",
+      "term": "buildout",
       "count": 1,
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
     },
     {
-      "term": "criminal",
+      "term": "bumps",
       "count": 1,
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05"
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
     }
   ],
   "themeAvg": [
     {
-      "key": "ai",
-      "name": "人工智能",
-      "totalHits": 157
-    },
-    {
       "key": "ai-compute",
       "name": "算力",
-      "totalHits": 154
+      "totalHits": 164
+    },
+    {
+      "key": "ai",
+      "name": "人工智能",
+      "totalHits": 160
     },
     {
       "key": "semiconductor",
       "name": "半导体",
-      "totalHits": 89
+      "totalHits": 93
     },
     {
       "key": "bank",
       "name": "银行",
+      "totalHits": 69
+    },
+    {
+      "key": "robotics",
+      "name": "机器人",
       "totalHits": 66
     },
     {
       "key": "metals",
       "name": "有色金属",
-      "totalHits": 63
-    },
-    {
-      "key": "robotics",
-      "name": "机器人",
-      "totalHits": 63
+      "totalHits": 64
     },
     {
       "key": "oil",
       "name": "石油石化",
-      "totalHits": 58
+      "totalHits": 61
     },
     {
       "key": "consumer-elec",
@@ -400,12 +405,12 @@
     {
       "key": "quantum",
       "name": "量子科技",
-      "totalHits": 24
+      "totalHits": 26
     },
     {
       "key": "ev",
       "name": "新能源车",
-      "totalHits": 18
+      "totalHits": 19
     },
     {
       "key": "brokerage",
