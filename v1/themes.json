@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T08:08:18.985Z",
+  "generatedAt": "2026-12-12T08:46:31.483Z",
   "source": {
     "path": "/themes.json",
     "note": "re-exported verbatim under the frozen path; the root /themes.json keeps evolving with the pipeline"
   },
   "status": "ok",
   "registry": "live",
-  "edition": "2026-12-11/13",
+  "edition": "2026-12-11/19",
   "themes": [
     {
       "key": "metals",
@@ -19,6 +19,20 @@
       "articleHits": 2,
       "matchedAliases": [
         "黄金"
+      ],
+      "constituents": []
+    },
+    {
+      "key": "robotics",
+      "name": "机器人",
+      "boardCode": "BK1408",
+      "boardName": "机器人",
+      "boardChangePct": null,
+      "boardUp": null,
+      "boardDown": null,
+      "articleHits": 2,
+      "matchedAliases": [
+        "机器人"
       ],
       "constituents": []
     },
@@ -37,30 +51,16 @@
       "constituents": []
     },
     {
-      "key": "ai-compute",
-      "name": "算力",
-      "boardCode": "BK1134",
-      "boardName": "算力概念",
+      "key": "ev",
+      "name": "新能源车",
+      "boardCode": "BK0900",
+      "boardName": "新能源车",
       "boardChangePct": null,
       "boardUp": null,
       "boardDown": null,
       "articleHits": 1,
       "matchedAliases": [
-        "算力"
-      ],
-      "constituents": []
-    },
-    {
-      "key": "semiconductor",
-      "name": "半导体",
-      "boardCode": "BK1036",
-      "boardName": "半导体",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 1,
-      "matchedAliases": [
-        "芯片"
+        "电动汽车"
       ],
       "constituents": []
     },
@@ -79,10 +79,22 @@
       "constituents": []
     },
     {
-      "key": "ev",
-      "name": "新能源车",
-      "boardCode": "BK0900",
-      "boardName": "新能源车",
+      "key": "ai-compute",
+      "name": "算力",
+      "boardCode": "BK1134",
+      "boardName": "算力概念",
+      "boardChangePct": null,
+      "boardUp": null,
+      "boardDown": null,
+      "articleHits": 0,
+      "matchedAliases": [],
+      "constituents": []
+    },
+    {
+      "key": "semiconductor",
+      "name": "半导体",
+      "boardCode": "BK1036",
+      "boardName": "半导体",
       "boardChangePct": null,
       "boardUp": null,
       "boardDown": null,
@@ -203,18 +215,6 @@
       "name": "消费电子",
       "boardCode": "BK1037",
       "boardName": "消费电子",
-      "boardChangePct": null,
-      "boardUp": null,
-      "boardDown": null,
-      "articleHits": 0,
-      "matchedAliases": [],
-      "constituents": []
-    },
-    {
-      "key": "robotics",
-      "name": "机器人",
-      "boardCode": "BK1408",
-      "boardName": "机器人",
       "boardChangePct": null,
       "boardUp": null,
       "boardDown": null,
