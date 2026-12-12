@@ -1,26 +1,11 @@
 {
-  "generatedAt": "2026-12-11T17:02:22.583Z",
+  "generatedAt": "2026-12-12T08:05:33.715Z",
   "source": "build-weekly",
   "windowDays": 7,
-  "daysCovered": 8,
-  "editions": 22,
-  "avgSentiment": -12.1,
+  "daysCovered": 7,
+  "editions": 20,
+  "avgSentiment": -10.1,
   "sentimentCurve": [
-    {
-      "date": "2026-12-04",
-      "hour": "06",
-      "score": -23
-    },
-    {
-      "date": "2026-12-04",
-      "hour": "13",
-      "score": -22
-    },
-    {
-      "date": "2026-12-04",
-      "hour": "19",
-      "score": -23
-    },
     {
       "date": "2026-12-05",
       "hour": "06",
@@ -115,44 +100,37 @@
       "date": "2026-12-11",
       "hour": "06",
       "score": -13
+    },
+    {
+      "date": "2026-12-11",
+      "hour": "13",
+      "score": -3
     }
   ],
   "sectorAvg": [
     {
       "key": "crypto",
       "label": "加密",
-      "avg": -63.3,
-      "editions": 18
+      "avg": -58.3,
+      "editions": 15
     },
     {
       "key": "china-ashare",
       "label": "A 股蓝筹",
-      "avg": -47.7,
-      "editions": 7
+      "avg": -45.7,
+      "editions": 8
     },
     {
       "key": "us-equity",
       "label": "美股",
-      "avg": -35.7,
-      "editions": 22
+      "avg": -31.8,
+      "editions": 20
     },
     {
       "key": "commodity-fx",
       "label": "商品汇率",
-      "avg": -30.4,
-      "editions": 22
-    },
-    {
-      "key": "china-etf",
-      "label": "ETF",
-      "avg": -19.8,
-      "editions": 22
-    },
-    {
-      "key": "china-equity",
-      "label": "中概港股",
-      "avg": 18.8,
-      "editions": 10
+      "avg": -27.3,
+      "editions": 20
     },
     {
       "key": "macro",
@@ -161,10 +139,22 @@
       "editions": 15
     },
     {
+      "key": "china-etf",
+      "label": "ETF",
+      "avg": -10.5,
+      "editions": 20
+    },
+    {
       "key": "general",
       "label": "大盘综合",
-      "avg": -7.5,
-      "editions": 22
+      "avg": -6.4,
+      "editions": 20
+    },
+    {
+      "key": "china-equity",
+      "label": "中概港股",
+      "avg": 5.7,
+      "editions": 7
     }
   ],
   "topEvents": [
@@ -173,85 +163,73 @@
       "displayName": "黄金期货",
       "title": "Comex Gold, Silver Settle Lower",
       "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
-      "count": 22
+      "count": 20
     },
     {
       "symbol": "GC=F",
       "displayName": "黄金期货",
       "title": "Russia's Crude Exports Fairly Stable Despite U.S. Sanctions, Goldman Says",
       "url": "https://www.wsj.com/articles/oil-futures-fall-after-trump-calls-for-tariffs-on-colombia-5b2a178c?mod=rss_markets_main",
-      "count": 22
+      "count": 20
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达董事会不考虑恢复黄仁勋的CEO职位",
       "url": "https://www.ftchinese.com/story/001111390",
-      "count": 22
+      "count": 20
     },
     {
       "symbol": "512480.SS",
       "displayName": "半导体ETF",
       "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
       "url": "https://www.ftchinese.com/story/001111367",
-      "count": 22
+      "count": 20
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达风波引发芯片出口限制担忧，中国AI企业股价大跌",
       "url": "https://www.ftchinese.com/story/001111367",
-      "count": 22
+      "count": 20
     },
     {
       "symbol": "512480.SS",
       "displayName": "半导体ETF",
       "title": "美议员就芯片出口管控问题向卢特尼克施压",
       "url": "https://www.ftchinese.com/story/001111365",
-      "count": 22
+      "count": 20
     },
     {
       "symbol": "NVDA",
       "displayName": "Nvidia",
       "title": "英伟达聘请前联邦检察官调查黄仁勋事件",
       "url": "https://www.ftchinese.com/story/001111342",
-      "count": 22
-    },
-    {
-      "symbol": "BTC-USD",
-      "displayName": "Bitcoin",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "count": 13
-    },
-    {
-      "symbol": "NVDA",
-      "displayName": "Nvidia",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "count": 13
+      "count": 20
     },
     {
       "symbol": "002594.SZ",
       "displayName": "比亚迪",
       "title": "比亚迪推迟匈牙利厂投产　毛焦尔总理：须守环保劳工法规",
       "url": "https://www.dw.com/zh/比亚迪推迟匈牙利厂投产　毛焦尔总理：须守环保劳工法规/a-80140457?maca=chi-rss-chi-all-1127-rdf",
-      "count": 13
+      "count": 12
+    },
+    {
+      "symbol": "0700.HK",
+      "displayName": "腾讯控股",
+      "title": "美国封堵海外算力  腾讯总裁称“让中国所有人都倒退了”",
+      "url": "https://www.dw.com/zh/美国封堵海外算力-腾讯总裁称-让中国所有人都倒退了/a-80117054?maca=chi-rss-chi-all-1127-rdf",
+      "count": 12
+    },
+    {
+      "symbol": "NVDA",
+      "displayName": "Nvidia",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "count": 11
     }
   ],
   "keywords": [
-    {
-      "term": "全球",
-      "count": 4,
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-08"
-    },
-    {
-      "term": "trump",
-      "count": 3,
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-05"
-    },
     {
       "term": "社1",
       "count": 3,
@@ -277,40 +255,22 @@
       "lastSeen": "2026-12-10"
     },
     {
-      "term": "nothing",
-      "count": 2,
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-05"
-    },
-    {
-      "term": "saw",
-      "count": 2,
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-05"
-    },
-    {
       "term": "上海",
       "count": 2,
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09"
     },
     {
+      "term": "全球",
+      "count": 2,
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-08"
+    },
+    {
       "term": "战争",
       "count": 2,
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05"
-    },
-    {
-      "term": "朗普",
-      "count": 2,
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-08"
-    },
-    {
-      "term": "特朗",
-      "count": 2,
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-08"
     },
     {
       "term": "算力",
@@ -325,16 +285,16 @@
       "lastSeen": "2026-12-07"
     },
     {
-      "term": "风险",
-      "count": 2,
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04"
-    },
-    {
       "term": "2026年12月7日",
       "count": 1,
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07"
+    },
+    {
+      "term": "5年",
+      "count": 1,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
     },
     {
       "term": "ai霸权的隐患",
@@ -359,53 +319,83 @@
       "count": 1,
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11"
+    },
+    {
+      "term": "checks",
+      "count": 1,
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07"
+    },
+    {
+      "term": "criminal",
+      "count": 1,
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    {
+      "term": "growth",
+      "count": 1,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
+    {
+      "term": "huang",
+      "count": 1,
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
+    },
+    {
+      "term": "investor",
+      "count": 1,
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05"
     }
   ],
   "themeAvg": [
     {
       "key": "ai-compute",
       "name": "算力",
-      "totalHits": 164
+      "totalHits": 155
     },
     {
       "key": "ai",
       "name": "人工智能",
-      "totalHits": 160
+      "totalHits": 138
     },
     {
       "key": "semiconductor",
       "name": "半导体",
-      "totalHits": 93
+      "totalHits": 82
     },
     {
       "key": "bank",
       "name": "银行",
-      "totalHits": 69
+      "totalHits": 63
     },
     {
       "key": "robotics",
       "name": "机器人",
-      "totalHits": 66
+      "totalHits": 55
     },
     {
       "key": "metals",
       "name": "有色金属",
-      "totalHits": 64
+      "totalHits": 50
     },
     {
       "key": "oil",
       "name": "石油石化",
-      "totalHits": 61
+      "totalHits": 50
     },
     {
       "key": "consumer-elec",
       "name": "消费电子",
-      "totalHits": 44
+      "totalHits": 32
     },
     {
       "key": "quantum",
       "name": "量子科技",
-      "totalHits": 26
+      "totalHits": 23
     },
     {
       "key": "ev",
@@ -413,31 +403,31 @@
       "totalHits": 19
     },
     {
-      "key": "brokerage",
-      "name": "券商",
-      "totalHits": 17
+      "key": "defense",
+      "name": "军工",
+      "totalHits": 13
     },
     {
-      "key": "gaming",
-      "name": "游戏",
+      "key": "brokerage",
+      "name": "券商",
       "totalHits": 13
     }
   ],
   "indexRows": [
     {
       "name": "上证指数",
-      "avgChangePct": -0.52,
-      "editions": 16
+      "avgChangePct": -0.43,
+      "editions": 15
     },
     {
       "name": "深证成指",
-      "avgChangePct": -1.32,
-      "editions": 16
+      "avgChangePct": -1.07,
+      "editions": 15
     },
     {
       "name": "创业板指",
-      "avgChangePct": -2.36,
-      "editions": 15
+      "avgChangePct": -1.96,
+      "editions": 14
     }
   ],
   "note": "零 AI · 纯算术周报 · 不构成投资建议"
