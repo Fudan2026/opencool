@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-16T00:03:43+08:00",
+  "generatedAt": "2026-12-16T15:30:56+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -11,7 +11,7 @@
     "lastDate": "2026-12-16",
     "days": 31,
     "tradingDays": 23,
-    "snapshots": 25,
+    "snapshots": 26,
     "revisionFiles": 0
   },
   "days": [
@@ -1663,10 +1663,9 @@
       "date": "2026-12-16",
       "tradingDay": true,
       "beforeLaunch": false,
-      "expectedSlots": 0,
-      "capturedSlots": 0,
-      "missingSlots": [],
-      "pendingSlots": [
+      "expectedSlots": 10,
+      "capturedSlots": 1,
+      "missingSlots": [
         "09:35",
         "10:05",
         "10:35",
@@ -1675,12 +1674,69 @@
         "13:05",
         "13:35",
         "14:05",
-        "14:35",
-        "15:05"
+        "14:35"
       ],
+      "pendingSlots": [],
       "revisions": 0,
-      "sections": {},
-      "gaps": []
+      "sections": {
+        "indices": 1,
+        "industries": 1,
+        "themes": 1,
+        "limitPool": 1
+      },
+      "gaps": [
+        {
+          "slot": "09:35",
+          "code": "missed",
+          "reason": "no snapshot for 09:35 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:05",
+          "code": "missed",
+          "reason": "no snapshot for 10:05 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:35",
+          "code": "missed",
+          "reason": "no snapshot for 10:35 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:05",
+          "code": "missed",
+          "reason": "no snapshot for 11:05 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "11:35",
+          "code": "missed",
+          "reason": "no snapshot for 11:35 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "13:05",
+          "code": "missed",
+          "reason": "no snapshot for 13:05 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "13:35",
+          "code": "missed",
+          "reason": "no snapshot for 13:35 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:05",
+          "code": "missed",
+          "reason": "no snapshot for 14:05 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:35",
+          "code": "missed",
+          "reason": "no snapshot for 14:35 on 2026-12-16 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "15:05",
+          "code": "section-unavailable",
+          "section": "fundFlows",
+          "reason": "ulist.np returned no fund-flow rows"
+        }
+      ]
     }
   ],
   "stories": {
@@ -1698,32 +1754,32 @@
     {
       "key": "1h",
       "hours": 1,
-      "measured": 4,
-      "pending": 1996,
+      "measured": 6,
+      "pending": 1994,
       "available": true
     },
     {
       "key": "1d",
       "hours": 24,
-      "measured": 6,
-      "pending": 1994,
+      "measured": 9,
+      "pending": 1991,
       "available": true
     },
     {
       "key": "5d",
       "hours": 120,
-      "measured": 6,
-      "pending": 1994,
+      "measured": 18,
+      "pending": 1982,
       "available": true
     }
   ],
   "gaps": [],
   "summary": {
-    "daysWithGaps": 21,
+    "daysWithGaps": 22,
     "daysComplete": 1,
-    "expectedSlots": 220,
-    "capturedSlots": 25,
-    "coveragePct": 11.4,
-    "gaps": 195
+    "expectedSlots": 230,
+    "capturedSlots": 26,
+    "coveragePct": 11.3,
+    "gaps": 205
   }
 }
