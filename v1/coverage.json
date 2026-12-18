@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-18T13:59:05+08:00",
+  "generatedAt": "2026-12-18T15:23:50+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -11,7 +11,7 @@
     "lastDate": "2026-12-18",
     "days": 33,
     "tradingDays": 25,
-    "snapshots": 28,
+    "snapshots": 29,
     "revisionFiles": 0
   },
   "days": [
@@ -1816,27 +1816,25 @@
       "date": "2026-12-18",
       "tradingDay": true,
       "beforeLaunch": false,
-      "expectedSlots": 7,
-      "capturedSlots": 2,
+      "expectedSlots": 10,
+      "capturedSlots": 3,
       "missingSlots": [
         "10:05",
         "10:35",
         "11:05",
         "11:35",
-        "13:05"
-      ],
-      "pendingSlots": [
+        "13:05",
         "14:05",
-        "14:35",
-        "15:05"
+        "14:35"
       ],
+      "pendingSlots": [],
       "revisions": 0,
       "sections": {
-        "indices": 2,
-        "industries": 2,
-        "themes": 2,
+        "indices": 3,
+        "industries": 3,
+        "themes": 3,
         "fundFlows": 2,
-        "limitPool": 2
+        "limitPool": 3
       },
       "gaps": [
         {
@@ -1863,6 +1861,22 @@
           "slot": "13:05",
           "code": "missed",
           "reason": "no snapshot for 13:05 on 2026-12-18 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:05",
+          "code": "missed",
+          "reason": "no snapshot for 14:05 on 2026-12-18 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "14:35",
+          "code": "missed",
+          "reason": "no snapshot for 14:35 on 2026-12-18 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "15:05",
+          "code": "section-unavailable",
+          "section": "fundFlows",
+          "reason": "ulist.np returned no fund-flow rows"
         }
       ]
     }
@@ -1905,9 +1919,9 @@
   "summary": {
     "daysWithGaps": 24,
     "daysComplete": 1,
-    "expectedSlots": 247,
-    "capturedSlots": 28,
-    "coveragePct": 11.3,
-    "gaps": 220
+    "expectedSlots": 250,
+    "capturedSlots": 29,
+    "coveragePct": 11.6,
+    "gaps": 223
   }
 }
