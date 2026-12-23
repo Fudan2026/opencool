@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataThrough": "2026-12-22T10:09:24+08:00",
+  "dataThrough": "2026-12-23T09:46:51+08:00",
   "timezone": "Asia/Shanghai",
   "headlineMetric": "marketExcessPct",
   "headlineReason": "Cross-sectional excess is the standard market-factor abnormal return and is computable from exactly the two snapshots a horizon needs, so the headline is never absent for a window that is otherwise measurable. `rawReturnPct` and `sectorExcessPct` (vs the sector's own trailing drift over the same length) are published alongside for every sample, but the trailing baseline needs a full prior window of tape and is therefore null through the early history.",
@@ -44,10 +44,10 @@
     "reproducibility": "no wall clock, no randomness; arrays are sorted by stable keys so a cold rebuild over identical inputs is byte-identical"
   },
   "tape": {
-    "days": 16,
-    "snapshots": 31,
+    "days": 17,
+    "snapshots": 32,
     "from": "2026-11-16T09:54:45+08:00",
-    "to": "2026-12-22T10:09:24+08:00",
+    "to": "2026-12-23T09:46:51+08:00",
     "slots": [
       "09:35",
       "10:05",
