@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-25T08:31:12+08:00",
+  "generatedAt": "2026-12-25T10:00:02+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -11,7 +11,7 @@
     "lastDate": "2026-12-25",
     "days": 40,
     "tradingDays": 30,
-    "snapshots": 34,
+    "snapshots": 35,
     "revisionFiles": 0
   },
   "days": [
@@ -2209,11 +2209,10 @@
       "date": "2026-12-25",
       "tradingDay": true,
       "beforeLaunch": false,
-      "expectedSlots": 0,
-      "capturedSlots": 0,
+      "expectedSlots": 1,
+      "capturedSlots": 1,
       "missingSlots": [],
       "pendingSlots": [
-        "09:35",
         "10:05",
         "10:35",
         "11:05",
@@ -2225,7 +2224,13 @@
         "15:05"
       ],
       "revisions": 0,
-      "sections": {},
+      "sections": {
+        "indices": 1,
+        "industries": 1,
+        "themes": 1,
+        "fundFlows": 1,
+        "limitPool": 1
+      },
       "gaps": []
     }
   ],
@@ -2266,10 +2271,10 @@
   "gaps": [],
   "summary": {
     "daysWithGaps": 28,
-    "daysComplete": 1,
-    "expectedSlots": 290,
-    "capturedSlots": 34,
-    "coveragePct": 11.7,
+    "daysComplete": 2,
+    "expectedSlots": 291,
+    "capturedSlots": 35,
+    "coveragePct": 12,
     "gaps": 260
   }
 }
