@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "v1",
-  "generatedAt": "2026-12-29T08:09:32+08:00",
+  "generatedAt": "2026-12-29T10:33:52+08:00",
   "timezone": "Asia/Shanghai",
   "tape": {
     "launchDate": "2026-11-16",
@@ -2375,12 +2375,13 @@
       "date": "2026-12-29",
       "tradingDay": true,
       "beforeLaunch": false,
-      "expectedSlots": 0,
+      "expectedSlots": 2,
       "capturedSlots": 0,
-      "missingSlots": [],
-      "pendingSlots": [
+      "missingSlots": [
         "09:35",
-        "10:05",
+        "10:05"
+      ],
+      "pendingSlots": [
         "10:35",
         "11:05",
         "11:35",
@@ -2392,7 +2393,18 @@
       ],
       "revisions": 0,
       "sections": {},
-      "gaps": []
+      "gaps": [
+        {
+          "slot": "09:35",
+          "code": "missed",
+          "reason": "no snapshot for 09:35 on 2026-12-29 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        },
+        {
+          "slot": "10:05",
+          "code": "missed",
+          "reason": "no snapshot for 10:05 on 2026-12-29 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+        }
+      ]
     }
   ],
   "stories": {
@@ -2431,11 +2443,11 @@
   ],
   "gaps": [],
   "summary": {
-    "daysWithGaps": 30,
+    "daysWithGaps": 31,
     "daysComplete": 1,
-    "expectedSlots": 310,
+    "expectedSlots": 312,
     "capturedSlots": 37,
     "coveragePct": 11.9,
-    "gaps": 277
+    "gaps": 279
   }
 }
