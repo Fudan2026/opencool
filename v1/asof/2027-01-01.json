@@ -3,7 +3,7 @@
   "namespace": "v1",
   "date": "2027-01-01",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2027-01-01T15:01:49+08:00",
+  "generatedAt": "2027-01-01T23:26:30+08:00",
   "tradingDay": true,
   "beforeLaunch": false,
   "expectedSlots": [
@@ -18,9 +18,7 @@
     "14:35",
     "15:05"
   ],
-  "pendingSlots": [
-    "15:05"
-  ],
+  "pendingSlots": [],
   "slots": [
     {
       "slot": "14:35",
@@ -10618,13 +10616,18 @@
       "slot": "14:05",
       "code": "missed",
       "reason": "no snapshot for 14:05 on 2027-01-01 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
+    },
+    {
+      "slot": "15:05",
+      "code": "missed",
+      "reason": "no snapshot for 15:05 on 2027-01-01 — the tick was dropped, or the exchange was closed (we cannot tell them apart offline)"
     }
   ],
   "counts": {
-    "expectedSlots": 9,
+    "expectedSlots": 10,
     "capturedSlots": 1,
     "revisionFiles": 0,
-    "gaps": 8
+    "gaps": 9
   },
   "note": "Each slot is the immutable first capture of that slot (the base file) with its two clocks: asOf is the market timestamp the values describe, observedAt is when we fetched them. Later re-captures are listed in captures[] and live at their own tape/<date>/<HHMM>.rev-N.json path; the base bytes are never rewritten. Every absent slot or section is named in gaps[] with a code."
 }
